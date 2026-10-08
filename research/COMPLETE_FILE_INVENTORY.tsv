@@ -121,15 +121,17 @@ research/RAW_EVIDENCE/stability.json	json	Orders 1.9–6	raw experimental eviden
 research/RAW_EVIDENCE/summary.json	json	Orders 1.9–6	raw experimental evidence			1543bd90571610e09d80393ec18d2c234cc607fb36ba2e08a64355171ea1a9ed	true	true	synthetic
 research/README.md	md	6.6 archival	archive material			2c593744d08cc0a30685e817544992e2fc831e3855ee71985275da2bec2fe84f	true	true	synthetic
 research/REPRODUCE_FROM_ZERO.md	md	6.6 archival	archive material			0419daf02f7c2841ca9d0983c7f4d1bdec478e0a535e276567f9492874b1ea55	true	true	synthetic
+research/RESEARCH_ARCHIVE_COMPLETION_REPORT.md	md	6.6 archival	archive material			fb084d6c190253306dd5f396f7f2419b93ae15427085ec902b25bacc60dd859e	true	true	synthetic
+research/RESEARCH_FREEZE_GITHUB_RECORD.md	md	6.6 archival	archive material			95c23de0c61c38a13e2a755ae42c18af1806fc391d54d1e301a4e67fc1b46e0e	true	true	synthetic
 research/RESEARCH_FREEZE_ORDER_6_REPORT.md	md	6.6 archival	archive material			d8f90bbeed0f4704fe768c4b2fd04494f45d4a97c1105773a8036424d992a120	true	true	synthetic
 research/RESEARCH_FREEZE_ORDER_6_SHA256.txt	txt	6.6 archival	archive material			9492b7e0a0836e254cf2f7d9b43a41917302a7a98c99832f8aedf33652215a46	true	true	synthetic
 research/RESEARCH_TIMELINE.md	md	6.6 archival	archive material			d50b607a33b85dab738dfa2f9e68f201d3414bcd8c9f15dad679f3681727ff27	true	true	synthetic
-research/RUNTIME_PROOF/harness.js	js	Order 2.3 / 4 / 4.1 / 5	runtime/harness artifact			30a347b669a28855a1d16ea7296c4abb32ca824aff48e40f47557a8fff096e59	true	true	synthetic
-research/RUNTIME_PROOF/index-C_c5mYtU.js	js	Order 2.3 / 4 / 4.1 / 5	runtime/harness artifact			e09d447f1f3cc766c7abc2faa70bbba5f2fd0262dc44c70dc6b774d25331d5f6	true	true	synthetic
-research/RUNTIME_PROOF/index.html	html	Order 2.3 / 4 / 4.1 / 5	runtime/harness artifact			044a50ee3f82b4efa539efd8e4219a0b7e13d4bb4ed37d9c79cacee246499711	true	true	synthetic
-research/RUNTIME_PROOF/stockfish-nnue-16-single.js	js	Order 2.3 / 4 / 4.1 / 5	runtime/harness artifact			e2958bb89fc6ee0faedde87284bbb7e14da2ab224f06ca1bd82e62eaca87d00b	true	true	synthetic
-research/RUNTIME_PROOF/stockfish-nnue-16.js	js	Order 2.3 / 4 / 4.1 / 5	runtime/harness artifact			a4323fce1dd227135d2a4f00687bdb503a37f3a14f0ecc8199b37ea50fd4ab9e	true	true	synthetic
-research/RUNTIME_PROOF/web-B84cQUAw.js	js	Order 2.3 / 4 / 4.1 / 5	runtime/harness artifact			7c42f1f29bad8dd3d0fdd40e8426f1093ba177b681f40f786d8333299db80f8f	true	true	synthetic
+research/RUNTIME_PROOF/harness.js	js	Orders 2.3–5	runtime/harness artifact			30a347b669a28855a1d16ea7296c4abb32ca824aff48e40f47557a8fff096e59	true	true	synthetic
+research/RUNTIME_PROOF/index-C_c5mYtU.js	js	Orders 2.3–5	runtime/harness artifact			e09d447f1f3cc766c7abc2faa70bbba5f2fd0262dc44c70dc6b774d25331d5f6	true	true	synthetic
+research/RUNTIME_PROOF/index.html	html	Orders 2.3–5	runtime/harness artifact			044a50ee3f82b4efa539efd8e4219a0b7e13d4bb4ed37d9c79cacee246499711	true	true	synthetic
+research/RUNTIME_PROOF/stockfish-nnue-16-single.js	js	Orders 2.3–5	runtime/harness artifact			e2958bb89fc6ee0faedde87284bbb7e14da2ab224f06ca1bd82e62eaca87d00b	true	true	synthetic
+research/RUNTIME_PROOF/stockfish-nnue-16.js	js	Orders 2.3–5	runtime/harness artifact			a4323fce1dd227135d2a4f00687bdb503a37f3a14f0ecc8199b37ea50fd4ab9e	true	true	synthetic
+research/RUNTIME_PROOF/web-B84cQUAw.js	js	Orders 2.3–5	runtime/harness artifact			7c42f1f29bad8dd3d0fdd40e8426f1093ba177b681f40f786d8333299db80f8f	true	true	synthetic
 research/SESSION_HANDOFF.md	md	6.6 archival	archive material			4c917d49e2ff9396ee860a8c42d28df657f7f5b0d4cb2ee3d0c54a78525a8d37	true	true	synthetic
 research/SOURCE_OF_TRUTH.md	md	6.6 archival	archive material			180a8edadc60ab1c4211fdc7957753b172b5be8b156010bad74929183aa481b9	true	true	synthetic
 research/SOURCE_SNAPSHOTS/grimchess-f1-forensic/1d09c9a0efa27c0a61f97cf345ac8c909419d5fa/ARCHIVE_COMPLETENESS.md	md	6.6 archival	historical source snapshot	grimchess-f1-forensic		e936faf9bed119104a0d3fb73cfe16dcf24aaa189c1cdb48e5430dd78436a27c	true	source-replay	historical
