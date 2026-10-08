@@ -1,0 +1,4 @@
+Materialised at 2026-10-08
+Historical snapshots: git archive exact commits
+Synthetic workspace: tar stream copy excluding node_modules and archive destinations
+Raw evidence: byte-preserving copies from order19/tests

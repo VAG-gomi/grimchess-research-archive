@@ -1,17 +1,14 @@
 # New Manus Session Bootstrap
 
-> This repository is a frozen research archive. Read `MASTER_RESEARCH_STATE.md`, `SESSION_HANDOFF.md`, `EXPERIMENT_REGISTRY.md`, `CLAIM_BOUNDARY.md`, `UNRESOLVED_QUESTIONS.md`, and the relevant order reports before modifying anything.
+The canonical entry point is the GitHub repository **`VAG-gomi/grimchess-research-archive`**. Clone it before relying on any conversation context.
 
-Do not assume historical GrimChess modules were causal. Do not modify frozen evidence. Do not begin Order 7 automatically. Ask the repository state—not the previous Manus conversation—what has been established.
+1. Read this bootstrap.
+2. Read `research/MASTER_RESEARCH_STATE.md`, `SESSION_HANDOFF.md`, and `EVIDENCE_LEDGER.md`.
+3. Verify `research/RESEARCH_FREEZE_COMPLETE_SHA256.txt` and `research/RESEARCH_FREEZE_COMPLETE_PARENT_SHA256.txt`.
+4. Inspect `research/SOURCE_SNAPSHOTS/` and `research/SYNTHETIC_WORKSPACE/`.
+5. Inspect raw evidence, variants, patches, and provenance.
+6. Only then interact with the user about a next experiment.
 
-Start with:
+This repository is frozen after **Order 6**. **Order 7 has NOT been executed. Do not infer that it has.**
 
-1. `research/MASTER_RESEARCH_STATE.md`
-2. `research/SESSION_HANDOFF.md`
-3. `research/EXPERIMENT_REGISTRY.md`
-4. `research/CLAIM_BOUNDARY.md`
-5. `research/UNRESOLVED_QUESTIONS.md`
-6. `research/ARTIFACT_INDEX.md`
-7. `research/ORDERS/ORDER_6.md` and `order19/ORDER_6_HISTORICAL_MODULE_AUDIT.md`
-
-The next concept is PredictionMap Causal Selector Construction, explicitly **NOT EXECUTED**.
+Do not assume historical GrimChess modules were causal. Do not modify frozen evidence, B1, Stockfish, candidate snapshots, or historical source snapshots. Any future PredictionMap selector would be new construction, not recovered historical behaviour.

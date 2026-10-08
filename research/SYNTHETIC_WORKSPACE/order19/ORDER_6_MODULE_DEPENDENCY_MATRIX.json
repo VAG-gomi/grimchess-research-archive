@@ -1,0 +1,224 @@
+{
+  "basis": "Source audit of Old recovered source, F1 forensic source, and current synthetic callers; no historical module activated.",
+  "modules": [
+    {
+      "module": "PredictionMap",
+      "source": "src/simulator/paradox/PredictionMap.ts:10-71",
+      "requiredInput": [
+        "fen",
+        "PositionFeatures",
+        "EngineCandidate[]",
+        "optional PatternRecord priors"
+      ],
+      "presentInImmutableSnapshot": {
+        "fen": true,
+        "candidates": true,
+        "candidateEvalCp": true,
+        "PositionFeatures": false,
+        "patternPriors": false
+      },
+      "canBeDerivedWithoutStockfish": "PositionFeatures can be derived from FEN by LiveAdapter; candidate evals cannot be derived without using preserved engine observations.",
+      "requiresMutableEngineState": false,
+      "requiresPreviousGameState": "Only for learned PatternRecord priors and map version; empty-map prediction does not require it.",
+      "requiresPostMoveState": false,
+      "requiresUndocumentedHistoricalState": true,
+      "mutationBehaviour": "predict increments internal sequence; applyRevision returns a new map version and does not mutate the original map.",
+      "snapshotOnlyFeasible": "PARTIALLY_FEASIBLE",
+      "candidateCapability": "CAN_RANK",
+      "missingInputs": [
+        "preserved historical priors/map records for the benchmark",
+        "documented probability calibration semantics"
+      ],
+      "evidenceConfidence": "HIGH",
+      "fenDependence": "FEN is accepted and stored in PredictionSnapshot/trace; scoring depends on features, candidates, and priors rather than board FEN directly."
+    },
+    {
+      "module": "ParadoxEngine",
+      "source": "src/simulator/paradox/ParadoxEngine.ts:12-69",
+      "requiredInput": [
+        "beginPosition: FEN, features, engine candidates",
+        "observeMove: prediction ID, observed move, eval before/after",
+        "validateRevision: external validation metrics"
+      ],
+      "presentInImmutableSnapshot": {
+        "FEN": true,
+        "candidates": true,
+        "features": false,
+        "observedMove": false,
+        "evalAfter": false,
+        "validationMetrics": false
+      },
+      "canBeDerivedWithoutStockfish": "Features can be derived from FEN; evals and the observed outcome are not available as pre-decision snapshot facts.",
+      "requiresMutableEngineState": true,
+      "requiresPreviousGameState": true,
+      "requiresPostMoveState": true,
+      "requiresUndocumentedHistoricalState": true,
+      "mutationBehaviour": "Stores predictions, contradictions, revisions; accepted revision replaces map state.",
+      "snapshotOnlyFeasible": "PARTIALLY_FEASIBLE for beginPosition only; NOT_FEASIBLE for full lifecycle",
+      "candidateCapability": "UNKNOWN",
+      "missingInputs": [
+        "observed move/evaluation",
+        "external validation metrics",
+        "historical map state"
+      ],
+      "evidenceConfidence": "HIGH",
+      "fenDependence": "FEN is stored in predictions and passed to PredictionMap; full lifecycle also depends on observed post-move data."
+    },
+    {
+      "module": "ForceModel",
+      "source": "src/simulator/ForceModel.ts:19-113",
+      "requiredInput": [
+        "ClassifiedMove.classification",
+        "sequential history"
+      ],
+      "presentInImmutableSnapshot": {
+        "classification": false,
+        "history": false
+      },
+      "canBeDerivedWithoutStockfish": "Not from the candidate snapshot alone.",
+      "requiresMutableEngineState": false,
+      "requiresPreviousGameState": true,
+      "requiresPostMoveState": true,
+      "requiresUndocumentedHistoricalState": false,
+      "mutationBehaviour": "Mutates internal state and appends timestamped history; clone and JSON restore preserve state.",
+      "snapshotOnlyFeasible": "NOT_FEASIBLE",
+      "candidateCapability": "CANNOT_SELECT",
+      "missingInputs": [
+        "post-move classification",
+        "sequential force history"
+      ],
+      "evidenceConfidence": "HIGH",
+      "fenDependence": "No FEN input or FEN-derived computation."
+    },
+    {
+      "module": "MoveClassifier",
+      "source": "src/simulator/MoveClassifier.ts:18-79",
+      "requiredInput": [
+        "SAN/UCI of actual move",
+        "before/after engine evaluations",
+        "best-move flag",
+        "player perspective"
+      ],
+      "presentInImmutableSnapshot": {
+        "candidateMoves": true,
+        "actualMove": false,
+        "evalBefore": false,
+        "evalAfter": false,
+        "bestMoveFlag": false
+      },
+      "canBeDerivedWithoutStockfish": "No; normal meaning depends on engine evaluations.",
+      "requiresMutableEngineState": false,
+      "requiresPreviousGameState": false,
+      "requiresPostMoveState": true,
+      "requiresUndocumentedHistoricalState": false,
+      "mutationBehaviour": "No internal mutation; output is a post-hoc classification.",
+      "snapshotOnlyFeasible": "NOT_FEASIBLE",
+      "candidateCapability": "CAN_SCORE_ONLY",
+      "missingInputs": [
+        "actual played move",
+        "after-state engine evaluation"
+      ],
+      "evidenceConfidence": "HIGH",
+      "fenDependence": "No FEN input; uses move notation, evaluations, and perspective."
+    },
+    {
+      "module": "ContradictionDetector",
+      "source": "src/simulator/paradox/ContradictionDetector.ts:4-24",
+      "requiredInput": [
+        "PredictionSnapshot",
+        "observedMove",
+        "evalBeforeCp",
+        "evalAfterCp",
+        "thresholds"
+      ],
+      "presentInImmutableSnapshot": {
+        "prediction": false,
+        "observedMove": false,
+        "evalBefore": false,
+        "evalAfter": false,
+        "thresholds": false
+      },
+      "canBeDerivedWithoutStockfish": "No for impact and contradiction kind.",
+      "requiresMutableEngineState": false,
+      "requiresPreviousGameState": true,
+      "requiresPostMoveState": true,
+      "requiresUndocumentedHistoricalState": true,
+      "mutationBehaviour": "No internal mutation; emits an event.",
+      "snapshotOnlyFeasible": "NOT_FEASIBLE",
+      "candidateCapability": "CANNOT_SELECT",
+      "missingInputs": [
+        "observed outcome",
+        "before/after evals",
+        "prediction state"
+      ],
+      "evidenceConfidence": "HIGH",
+      "fenDependence": "No FEN input; uses prediction and observed/evaluation outcome."
+    },
+    {
+      "module": "MapRevisionEngine",
+      "source": "src/simulator/paradox/MapRevisionEngine.ts:4-25",
+      "requiredInput": [
+        "PredictionSnapshot",
+        "ContradictionEvent",
+        "validation metrics"
+      ],
+      "presentInImmutableSnapshot": {
+        "prediction": false,
+        "contradiction": false,
+        "validationMetrics": false
+      },
+      "canBeDerivedWithoutStockfish": "Proposal mechanics can run only after a contradiction exists; validation metrics are external.",
+      "requiresMutableEngineState": true,
+      "requiresPreviousGameState": true,
+      "requiresPostMoveState": true,
+      "requiresUndocumentedHistoricalState": true,
+      "mutationBehaviour": "Returns proposal; ParadoxEngine applies accepted proposal by replacing PredictionMap.",
+      "snapshotOnlyFeasible": "NOT_FEASIBLE",
+      "candidateCapability": "CANNOT_SELECT",
+      "missingInputs": [
+        "contradiction",
+        "validation metrics",
+        "historical map state"
+      ],
+      "evidenceConfidence": "HIGH",
+      "fenDependence": "No FEN input; derives pattern key from prediction features and observed contradiction."
+    },
+    {
+      "module": "Oracle",
+      "source": "src/simulator/OracleService.ts:17-87; historical src/hooks/useOracle.ts:21-54",
+      "requiredInput": [
+        "FEN",
+        "move history",
+        "player/engine moves",
+        "classification",
+        "forces",
+        "stage",
+        "body type",
+        "API availability"
+      ],
+      "presentInImmutableSnapshot": {
+        "FEN": true,
+        "moveHistory": false,
+        "moves": false,
+        "classification": false,
+        "forces": false,
+        "stage": false,
+        "bodyType": false
+      },
+      "canBeDerivedWithoutStockfish": "Narration request can be assembled only after the move and analysis state exist; no selector output is defined.",
+      "requiresMutableEngineState": false,
+      "requiresPreviousGameState": true,
+      "requiresPostMoveState": true,
+      "requiresUndocumentedHistoricalState": false,
+      "mutationBehaviour": "Abort controller and offline queue; external API state.",
+      "snapshotOnlyFeasible": "NOT_FEASIBLE",
+      "candidateCapability": "CANNOT_SELECT",
+      "missingInputs": [
+        "post-move narrative state",
+        "external API response"
+      ],
+      "evidenceConfidence": "HIGH",
+      "fenDependence": "FEN is transmitted as narration context, not used to select or score a move."
+    }
+  ]
+}

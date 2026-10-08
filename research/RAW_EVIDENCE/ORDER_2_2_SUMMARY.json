@@ -1,0 +1,17 @@
+{
+  "positions": 75,
+  "b0Applied": 75,
+  "b1Selected": 75,
+  "b1Applied": 75,
+  "b1SelectedEqualsB0": 51,
+  "b1SelectedDiffersB0": 24,
+  "b1Rank1": 51,
+  "b1Rank2": 13,
+  "b1Rank3": 11,
+  "b1SelectedEqualsApplied": 75,
+  "fenChanged": 75,
+  "additionalStockfishSearches": 0,
+  "snapshotHashPairsIdentical": 75,
+  "candidateSetHashPairsIdentical": 75,
+  "deterministicRepeat": 75
+}

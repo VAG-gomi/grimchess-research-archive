@@ -1,0 +1,226 @@
+{
+  "protocol": {
+    "engine": "Stockfish 16",
+    "classical": true,
+    "threads": 1,
+    "multiPV": 1,
+    "depth": 16,
+    "searchmoves": true,
+    "freshWorkers": true,
+    "rawRecords": 86
+  },
+  "mateRule": "No mate-to-CP conversion; qualitative ordering: winning mate > CP > losing mate; winning mates prefer smaller positive distance; losing mates prefer larger absolute distance.",
+  "variants": {
+    "B1-ABL-CAPTURE-001": {
+      "positions": 75,
+      "freshReferenceRecords": 44,
+      "referenceEffectVsB1": "MIXED",
+      "countsVsB1": {
+        "LOSS": 17,
+        "NEUTRAL": 53,
+        "GAIN": 5
+      },
+      "countsVsB0": {
+        "LOSS": 28,
+        "NEUTRAL": 46,
+        "GAIN": 1
+      },
+      "deltaVsB1": {
+        "numericPairs": 69,
+        "meanCp": -90.10144927536231,
+        "medianCp": 0,
+        "minCp": -3450,
+        "maxCp": 119,
+        "positive": 3,
+        "zero": 49,
+        "negative": 17
+      },
+      "deltaVsB0": {
+        "numericPairs": 69,
+        "meanCp": -104.6376811594203,
+        "medianCp": 0,
+        "minCp": -3450,
+        "maxCp": 107,
+        "positive": 1,
+        "zero": 41,
+        "negative": 27
+      },
+      "allAbPathStable": true
+    },
+    "B1-ABL-CASTLE-001": {
+      "positions": 75,
+      "freshReferenceRecords": 0,
+      "referenceEffectVsB1": "NEUTRAL",
+      "countsVsB1": {
+        "NEUTRAL": 75
+      },
+      "countsVsB0": {
+        "NEUTRAL": 53,
+        "LOSS": 18,
+        "GAIN": 4
+      },
+      "deltaVsB1": {
+        "numericPairs": 71,
+        "meanCp": 0.0,
+        "medianCp": 0,
+        "minCp": 0,
+        "maxCp": 0,
+        "positive": 0,
+        "zero": 71,
+        "negative": 0
+      },
+      "deltaVsB0": {
+        "numericPairs": 69,
+        "meanCp": -14.53623188405797,
+        "medianCp": 0,
+        "minCp": -304,
+        "maxCp": 107,
+        "positive": 4,
+        "zero": 50,
+        "negative": 15
+      },
+      "allAbPathStable": true
+    },
+    "B1-ABL-CENTRAL-001": {
+      "positions": 75,
+      "freshReferenceRecords": 14,
+      "referenceEffectVsB1": "MIXED",
+      "countsVsB1": {
+        "NEUTRAL": 69,
+        "GAIN": 4,
+        "LOSS": 2
+      },
+      "countsVsB0": {
+        "NEUTRAL": 55,
+        "GAIN": 4,
+        "LOSS": 16
+      },
+      "deltaVsB1": {
+        "numericPairs": 71,
+        "meanCp": 1.1267605633802817,
+        "medianCp": 0,
+        "minCp": -13,
+        "maxCp": 41,
+        "positive": 4,
+        "zero": 65,
+        "negative": 2
+      },
+      "deltaVsB0": {
+        "numericPairs": 69,
+        "meanCp": -13.376811594202898,
+        "medianCp": 0,
+        "minCp": -304,
+        "maxCp": 107,
+        "positive": 4,
+        "zero": 52,
+        "negative": 13
+      },
+      "allAbPathStable": true
+    },
+    "B1-ABL-CHECK-001": {
+      "positions": 75,
+      "freshReferenceRecords": 22,
+      "referenceEffectVsB1": "MIXED",
+      "countsVsB1": {
+        "NEUTRAL": 64,
+        "GAIN": 7,
+        "LOSS": 4
+      },
+      "countsVsB0": {
+        "NEUTRAL": 58,
+        "GAIN": 3,
+        "LOSS": 14
+      },
+      "deltaVsB1": {
+        "numericPairs": 71,
+        "meanCp": 10.140845070422536,
+        "medianCp": 0,
+        "minCp": -107,
+        "maxCp": 304,
+        "positive": 6,
+        "zero": 63,
+        "negative": 2
+      },
+      "deltaVsB0": {
+        "numericPairs": 69,
+        "meanCp": -4.101449275362318,
+        "medianCp": 0,
+        "minCp": -119,
+        "maxCp": 105,
+        "positive": 3,
+        "zero": 56,
+        "negative": 10
+      },
+      "allAbPathStable": true
+    },
+    "B1-ABL-DEVELOPMENT-001": {
+      "positions": 75,
+      "freshReferenceRecords": 6,
+      "referenceEffectVsB1": "GAIN",
+      "countsVsB1": {
+        "NEUTRAL": 72,
+        "GAIN": 3
+      },
+      "countsVsB0": {
+        "NEUTRAL": 56,
+        "GAIN": 4,
+        "LOSS": 15
+      },
+      "deltaVsB1": {
+        "numericPairs": 71,
+        "meanCp": 0.8591549295774648,
+        "medianCp": 0,
+        "minCp": 0,
+        "maxCp": 41,
+        "positive": 3,
+        "zero": 68,
+        "negative": 0
+      },
+      "deltaVsB0": {
+        "numericPairs": 69,
+        "meanCp": -13.652173913043478,
+        "medianCp": 0,
+        "minCp": -304,
+        "maxCp": 107,
+        "positive": 4,
+        "zero": 53,
+        "negative": 12
+      },
+      "allAbPathStable": true
+    },
+    "B1-ABL-PROMOTION-001": {
+      "positions": 75,
+      "freshReferenceRecords": 0,
+      "referenceEffectVsB1": "NEUTRAL",
+      "countsVsB1": {
+        "NEUTRAL": 75
+      },
+      "countsVsB0": {
+        "NEUTRAL": 53,
+        "LOSS": 18,
+        "GAIN": 4
+      },
+      "deltaVsB1": {
+        "numericPairs": 71,
+        "meanCp": 0.0,
+        "medianCp": 0,
+        "minCp": 0,
+        "maxCp": 0,
+        "positive": 0,
+        "zero": 71,
+        "negative": 0
+      },
+      "deltaVsB0": {
+        "numericPairs": 69,
+        "meanCp": -14.53623188405797,
+        "medianCp": 0,
+        "minCp": -304,
+        "maxCp": 107,
+        "positive": 4,
+        "zero": 50,
+        "negative": 15
+      },
+      "allAbPathStable": true
+    }
+  }
+}

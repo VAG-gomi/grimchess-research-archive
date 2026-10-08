@@ -16,3 +16,7 @@
 ## Integrity rule
 
 This archive does not claim that every internal Manus action was preserved. It records only the files and provenance available in the active sandbox and labels limitations explicitly.
+
+## Order 6.6 materialisation boundary
+
+`MISSING_FROM_ARCHIVE` items and unresolved commit-text discrepancies are listed in `ORDER_6_6_ARCHIVAL_LIMITATIONS.md`. The archive preserves actual source and evidence files where found; it does not claim unavailable command logs, browser-session internals, or verbatim prior-order prompts.

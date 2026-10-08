@@ -1,0 +1,30 @@
+GrimChess Order 2.1 Cryptographic Manifest
+
+Frozen forensic source commit: 1d09c9a0efa27c0a61f97cf345ac8c909419d5fa
+
+Application-source files:
+  RuntimeDecisionBoundary.ts: ccaf4fd1abdc24f4c37e0ce7c50f4c3dace1759a97cb278c75ad7c7967e40c82
+  GrimHybridSelector.ts: af789a49439ce57be7ef1016992261490f0af306b7c90d2c045aa444c57d9cb0
+  simulator/index.ts: 8685feb8cb0c5db9dc60bd598df39c35ea5e2f02c7748d32afca66b74daf459e
+  App.tsx (unchanged): e855d35d758e6f02d57fa4dfc54a2c7f61374b5fb146703fc82c826748366884
+
+Frozen Stockfish substrate:
+  stockfish-nnue-16-single.js: e2958bb89fc6ee0faedde87284bbb7e14da2ab224f06ca1bd82e62eaca87d00b
+  stockfish-nnue-16-single.wasm: a7acf7f20cb81d755b39b3dd42a4bdfd6e8c8d3d203d9fbdc525e40e1f68df08
+  package.json: 8dea622939b15e6913efdc02bb20dffe3c6d457bd86d6745daa6bfa48633c8af
+  package-lock.json: 7c7ee7ded25b6c43159eca1f064c00392ed9935683fd3a42aafd1322974fb0e5
+  pnpm-lock.yaml: 35763217e08d637b74a2617415ec9dc178fc17c3323708a1497e352d415f4748
+
+Frozen experimental inputs:
+  candidate_snapshots.jsonl: a0742f07a01d1d3008beee093a33daa7637ee374ebc03403d6e4f416c80c08ee
+  90-position panel: 2b125fae5674146f2ae3d8b0ff7dd3d43932c9525c2b5f5693f77a69ba65bac3
+
+Order 2.1 outputs:
+  ORDER_2_1_POSITION_RESULTS.jsonl: 6c92752753be040ae2e50d4fe3b407badcdb71549df5835f1fd83b39729b5a66
+  ORDER_2_1_DECISION_TRACE.jsonl: 33a08d8f5d69ceafecdfa9b25098a2fc288e407608f9a5e468f9dfcea416cf70
+  ORDER_2_1_SUMMARY.json: 9eff7e553462518274c70d448f44445ab2f37d683f47a0111f1bf5070e1feaa3
+
+Preservation statement:
+  Stockfish JS/WASM, NNUE assets, parameters, UCI commands, candidate parser,
+  package dependencies, lockfiles, 90-position panel, and frozen snapshots were
+  not modified during Order 2.1.

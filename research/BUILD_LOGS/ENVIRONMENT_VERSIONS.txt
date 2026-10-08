@@ -1,0 +1,17 @@
+ORDER 6.6 ENVIRONMENT SNAPSHOT
+Thu Oct  8 18:20:10 UTC 2026
+v22.13.0
+10.9.2
+11.25.0
+openjdk version "21.0.12.1" 2026-08-18
+--- declared versions ---
+name "grimchess-mobile"
+version "1.0.0"
+packageManager undefined
+engines undefined
+react ^18.3.1
+typescript ^5.5.3
+vite ^5.3.4
+chess.js ^1.0.0-beta.8
+@capacitor/core ^6.0.0
+@capacitor/cli ^6.0.0

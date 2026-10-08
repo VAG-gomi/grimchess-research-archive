@@ -1,0 +1,11 @@
+{
+  "identifier": "B1-FROZEN-001",
+  "b1ImplementationHash": "af789a49439ce57be7ef1016992261490f0af306b7c90d2c045aa444c57d9cb0",
+  "positions": 75,
+  "sameExternalScores": 75,
+  "sameSelectedCandidate": 75,
+  "sameSelectionRank": 75,
+  "sameSelectionSource": 75,
+  "discrepancies": [],
+  "result": "PASS_75_OF_75"
+}

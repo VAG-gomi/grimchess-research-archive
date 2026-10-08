@@ -1,0 +1,110 @@
+[
+  {
+    "id": "defensive-01",
+    "category": "defensive",
+    "fen": "4k3/8/8/8/8/8/4K3/8 b - - 0 1",
+    "description": "defensive survival fixture; deterministic fixture 1",
+    "difficulty": 5,
+    "referenceMoves": [],
+    "referenceSource": null
+  },
+  {
+    "id": "defensive-15",
+    "category": "defensive",
+    "fen": "4k3/8/8/8/8/8/8/4K3 w - - 0 1",
+    "description": "defensive survival fixture; deterministic fixture 15",
+    "difficulty": 7,
+    "referenceMoves": [],
+    "referenceSource": null
+  },
+  {
+    "id": "dynamic-01",
+    "category": "dynamic",
+    "fen": "rnbk1bnr/ppp2ppp/4p3/3p2P1/P3B3/1P2P3/2PPqP1P/RNB1QRK1 w - - 3 15",
+    "description": "branching and multi-response fixture; deterministic fixture 1",
+    "difficulty": 4,
+    "referenceMoves": [],
+    "referenceSource": null
+  },
+  {
+    "id": "dynamic-10",
+    "category": "dynamic",
+    "fen": "B1bq1knr/3p1p2/5r2/p1p1p1bp/NnP1P2N/8/PP1P1P1P/R1BQK2R w - - 2 17",
+    "description": "branching and multi-response fixture; deterministic fixture 10",
+    "difficulty": 6,
+    "referenceMoves": [],
+    "referenceSource": null
+  },
+  {
+    "id": "endgame-01",
+    "category": "endgame",
+    "fen": "8/8/3k4/8/4R3/8/3K4/8 w - - 2 2",
+    "description": "endgame state-transition fixture; deterministic fixture 1",
+    "difficulty": 5,
+    "referenceMoves": [],
+    "referenceSource": null
+  },
+  {
+    "id": "endgame-15",
+    "category": "endgame",
+    "fen": "8/7k/8/8/8/8/4R3/6K1 w - - 2 2",
+    "description": "endgame state-transition fixture; deterministic fixture 15",
+    "difficulty": 7,
+    "referenceMoves": [],
+    "referenceSource": null
+  },
+  {
+    "id": "positional-trap-01",
+    "category": "positional-trap",
+    "fen": "2bq1b1r/1ppp1ppp/r1n2kN1/pB1n4/4PP2/3P4/PPP3PP/RNBQ1RK1 w - - 5 11",
+    "description": "deceptive immediate-evaluation fixture; deterministic fixture 1",
+    "difficulty": 4,
+    "referenceMoves": [],
+    "referenceSource": null
+  },
+  {
+    "id": "positional-trap-10",
+    "category": "positional-trap",
+    "fen": "rnbq1r1k/2p2ppp/p4n2/1p1ppB2/2P1P2P/2b2NP1/PP1P1P2/R1BQK2R w KQ - 0 13",
+    "description": "deceptive immediate-evaluation fixture; deterministic fixture 10",
+    "difficulty": 6,
+    "referenceMoves": [],
+    "referenceSource": null
+  },
+  {
+    "id": "strategic-01",
+    "category": "strategic",
+    "fen": "2bq3r/1ppp1ppp/r1nb1kN1/pB1n4/4PP2/3P4/PPP1Q1PP/RNB2RK1 w - - 9 13",
+    "description": "positional and long-horizon fixture; deterministic fixture 1",
+    "difficulty": 4,
+    "referenceMoves": [],
+    "referenceSource": null
+  },
+  {
+    "id": "strategic-20",
+    "category": "strategic",
+    "fen": "r1bqn1kr/p2N1pbp/2p3p1/npp1p3/1PP5/3QP1P1/P2P1P1P/R1B1K1NR w KQ - 4 15",
+    "description": "positional and long-horizon fixture; deterministic fixture 20",
+    "difficulty": 9,
+    "referenceMoves": [],
+    "referenceSource": null
+  },
+  {
+    "id": "tactical-01",
+    "category": "tactical",
+    "fen": "r1b1kbnr/1p1ppppp/nq6/pBp5/5P2/4P2N/PPPP2PP/RNBQK2R w KQkq - 2 5",
+    "description": "forcing and calculation fixture; deterministic fixture 1",
+    "difficulty": 4,
+    "referenceMoves": [],
+    "referenceSource": null
+  },
+  {
+    "id": "tactical-20",
+    "category": "tactical",
+    "fen": "rnb1kbnr/pp1pp1p1/8/q1p2p2/P5Pp/2P2P1B/1P1PP2P/RNBQK1NR w KQkq - 0 7",
+    "description": "forcing and calculation fixture; deterministic fixture 20",
+    "difficulty": 9,
+    "referenceMoves": [],
+    "referenceSource": null
+  }
+]

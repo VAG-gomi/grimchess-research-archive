@@ -1,0 +1,15 @@
+{
+  "positions": 90,
+  "b1Decisions": 90,
+  "b0AppliedMoves": 75,
+  "b1Selections": 90,
+  "b1AppliedMoves": 75,
+  "b1SelectedCandidate": 90,
+  "b1SelectedMoveActuallyApplied": 75,
+  "b1DifferentFromB0": 27,
+  "additionalStockfishSearches": 0,
+  "pairedSnapshotIdentical": 90,
+  "b1DeterministicApplication": 90,
+  "runtimeIntegrationSuccess": 75,
+  "b1Fallbacks": 0
+}

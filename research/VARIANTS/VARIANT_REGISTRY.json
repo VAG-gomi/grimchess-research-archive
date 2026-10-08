@@ -1,0 +1,86 @@
+[
+  {
+    "identifier": "B1-FROZEN-001",
+    "source": "src/src/simulator/GrimHybridSelector.ts",
+    "archive_source": "research/SYNTHETIC_WORKSPACE/src/src/simulator/GrimHybridSelector.ts",
+    "sha256": "af789a49439ce57be7ef1016992261490f0af306b7c90d2c045aa444c57d9cb0",
+    "parent": "B0",
+    "changed_component": "capture/promotion/check/castle/centralDestination/development scoring",
+    "stockfish_modified": false,
+    "candidates_modified": false,
+    "app_wiring_modified": true,
+    "reference_data_fed_into_selector": false
+  },
+  {
+    "identifier": "B1-ABL-CAPTURE-001",
+    "source": "order19/order5_variants/B1-ABL-CAPTURE-001.js",
+    "archive_source": "research/VARIANTS/B1-ABL-CAPTURE-001.js",
+    "sha256": "f438539f998c0a5d227b579a8c1af90dadcf77de40747f8503e3b37fc7617999",
+    "parent": "B1-FROZEN-001",
+    "changed_component": "capture",
+    "stockfish_modified": false,
+    "candidates_modified": false,
+    "app_wiring_modified": false,
+    "reference_data_fed_into_selector": false
+  },
+  {
+    "identifier": "B1-ABL-CASTLE-001",
+    "source": "order19/order5_variants/B1-ABL-CASTLE-001.js",
+    "archive_source": "research/VARIANTS/B1-ABL-CASTLE-001.js",
+    "sha256": "dc073f227f5743a4ee439fc602b03e0e59ee3bac08dc395f28e982c0516f6bf8",
+    "parent": "B1-FROZEN-001",
+    "changed_component": "castle",
+    "stockfish_modified": false,
+    "candidates_modified": false,
+    "app_wiring_modified": false,
+    "reference_data_fed_into_selector": false
+  },
+  {
+    "identifier": "B1-ABL-CENTRAL-001",
+    "source": "order19/order5_variants/B1-ABL-CENTRAL-001.js",
+    "archive_source": "research/VARIANTS/B1-ABL-CENTRAL-001.js",
+    "sha256": "cbd7cef670b2b4b99b14fa8d682dcb5b1b605397b969d7175438b18bd9a13d4b",
+    "parent": "B1-FROZEN-001",
+    "changed_component": "central",
+    "stockfish_modified": false,
+    "candidates_modified": false,
+    "app_wiring_modified": false,
+    "reference_data_fed_into_selector": false
+  },
+  {
+    "identifier": "B1-ABL-CHECK-001",
+    "source": "order19/order5_variants/B1-ABL-CHECK-001.js",
+    "archive_source": "research/VARIANTS/B1-ABL-CHECK-001.js",
+    "sha256": "d143d92b0a0fafe690e900aabd531ff5162a99ef3183dff4abdf9cdd357de3e1",
+    "parent": "B1-FROZEN-001",
+    "changed_component": "check",
+    "stockfish_modified": false,
+    "candidates_modified": false,
+    "app_wiring_modified": false,
+    "reference_data_fed_into_selector": false
+  },
+  {
+    "identifier": "B1-ABL-DEVELOPMENT-001",
+    "source": "order19/order5_variants/B1-ABL-DEVELOPMENT-001.js",
+    "archive_source": "research/VARIANTS/B1-ABL-DEVELOPMENT-001.js",
+    "sha256": "f65e0fe556f3c8a90e070778918bc9beafeefcdbcbc679e42876df7613fd954c",
+    "parent": "B1-FROZEN-001",
+    "changed_component": "development",
+    "stockfish_modified": false,
+    "candidates_modified": false,
+    "app_wiring_modified": false,
+    "reference_data_fed_into_selector": false
+  },
+  {
+    "identifier": "B1-ABL-PROMOTION-001",
+    "source": "order19/order5_variants/B1-ABL-PROMOTION-001.js",
+    "archive_source": "research/VARIANTS/B1-ABL-PROMOTION-001.js",
+    "sha256": "263521e41a665a1a61db25ef0f362f1c45dbf443e90c0f1b31b2e5d1a96bcec2",
+    "parent": "B1-FROZEN-001",
+    "changed_component": "promotion",
+    "stockfish_modified": false,
+    "candidates_modified": false,
+    "app_wiring_modified": false,
+    "reference_data_fed_into_selector": false
+  }
+]

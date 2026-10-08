@@ -1,0 +1,3 @@
+# Exact historical/source snapshots may contain CRLF; preserve bytes and suppress text diff checks.
+*.bat -text -diff
+research/SOURCE_SNAPSHOTS/**/*.bat -text -diff

@@ -1,0 +1,18 @@
+{
+  "positions": 90,
+  "selected": 90,
+  "failed": 0,
+  "selectionChanged": 27,
+  "selectionRetained": 63,
+  "candidateValid": 90,
+  "legal": 90,
+  "deterministic": 90,
+  "snapshotUnchanged": 90,
+  "candidateSetUnchanged": 90,
+  "additionalStockfishSearches": 0,
+  "rankDistribution": {
+    "1": 63,
+    "2": 13,
+    "3": 14
+  }
+}

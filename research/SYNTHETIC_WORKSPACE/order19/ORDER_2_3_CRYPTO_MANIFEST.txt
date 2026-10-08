@@ -1,0 +1,26 @@
+GrimChess Order 2.3 Cryptographic Manifest
+
+Workspace commit: synthetic workspace has no Git metadata; protected file hashes are authoritative
+
+Protected inputs:
+  App.tsx: 20e380e089d3b63c5aa55b465ec54122846e04270a5a0a2a2a21a96fdc23afc1
+  StockfishAdapter.ts: c2ae1750d7f9f2edc82e6f2d45538d28ba4786380caf234737fcb42ab0051f55
+  types.ts: 45262d15078e01ede5850e47aef261c130970a8018750d2ab5f90952608e5e61
+  Stockfish JS: e2958bb89fc6ee0faedde87284bbb7e14da2ab224f06ca1bd82e62eaca87d00b
+  Stockfish WASM: a7acf7f20cb81d755b39b3dd42a4bdfd6e8c8d3d203d9fbdc525e40e1f68df08
+  package.json: 8dea622939b15e6913efdc02bb20dffe3c6d457bd86d6745daa6bfa48633c8af
+  package-lock.json: 7c7ee7ded25b6c43159eca1f064c00392ed9935683fd3a42aafd1322974fb0e5
+  pnpm-lock.yaml: 35763217e08d637b74a2617415ec9dc178fc17c3323708a1497e352d415f4748
+  candidate_snapshots.jsonl: a0742f07a01d1d3008beee093a33daa7637ee374ebc03403d6e4f416c80c08ee
+  B0_POSITION_RESULTS.jsonl: 46f827a88968838c1655a8f6959d8319ff2d2e9d041eba7b706cb8c0a25c1ae9
+
+Order 2.3 outputs:
+  ORDER_2_3_LIVE_PATH_REPORT.md: 65c58a0cb9d5241f026b1f20cd67c879877438ad01a17074ea50f7c0e7bac13f
+  ORDER_2_3_SMOKE_TRACE.jsonl: 8615fa04fe77ecdd1223d51a24a5977aa7ea330e1bc4694ad4be8edd6abd7163
+  ORDER_2_3_FULL_RESULTS.jsonl: be12159891e251b57cfdae412a596099e529cef9b785cb7c9aef23b66c36d677
+  ORDER_2_3_DECISION_TRACE.jsonl: fa80d3adc74263c9b08e7c7dd7a93de9cb098e35f7d8b5970580ba30be3b8097
+  ORDER_2_3_CALL_PATH.md: 143b7b15438378ddb82b4ad11f77871a42b930dac71742480bd41bb07e7f1df1
+  ORDER_2_3_MODE_COMPARISON.md: 13ba26fc7f4fac3ae420c2fa840c700d812395432aa945a23adfe7b3812c0e81
+  ORDER_2_3_FAILURE_REPORT.md: f62adeabc8a1a1eacd61288a4eff328c1d92e38b43ac533ee3a74bc3e76ba42e
+
+Preservation: Stockfish JS/WASM, NNUE assets, parameters, package dependencies, lockfiles, frozen candidate snapshots, B1 formula, and tie-breaking were not changed.

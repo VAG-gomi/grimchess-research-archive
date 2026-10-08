@@ -1,0 +1,30 @@
+GrimChess Order 2.2 Cryptographic Manifest
+
+Frozen forensic source commit: 1d09c9a0efa27c0a61f97cf345ac8c909419d5fa
+
+Frozen inputs:
+  candidate_snapshots.jsonl: a0742f07a01d1d3008beee093a33daa7637ee374ebc03403d6e4f416c80c08ee
+  90-position panel: 2b125fae5674146f2ae3d8b0ff7dd3d43932c9525c2b5f5693f77a69ba65bac3
+  package.json: 8dea622939b15e6913efdc02bb20dffe3c6d457bd86d6745daa6bfa48633c8af
+  package-lock.json: 7c7ee7ded25b6c43159eca1f064c00392ed9935683fd3a42aafd1322974fb0e5
+  pnpm-lock.yaml: 35763217e08d637b74a2617415ec9dc178fc17c3323708a1497e352d415f4748
+  Stockfish JS: e2958bb89fc6ee0faedde87284bbb7e14da2ab224f06ca1bd82e62eaca87d00b
+  Stockfish WASM: a7acf7f20cb81d755b39b3dd42a4bdfd6e8c8d3d203d9fbdc525e40e1f68df08
+  GrimHybridSelector.ts: af789a49439ce57be7ef1016992261490f0af306b7c90d2c045aa444c57d9cb0
+  RuntimeDecisionBoundary.ts: ccaf4fd1abdc24f4c37e0ce7c50f4c3dace1759a97cb278c75ad7c7967e40c82
+  App.tsx: e855d35d758e6f02d57fa4dfc54a2c7f61374b5fb146703fc82c826748366884
+
+Derived panel and eligibility:
+  ORDER_2_2_PANEL_ELIGIBILITY.jsonl: a25189911a7786bc153c6ad988fb67d8d2181c9552ed1c3a4e8bf7941c1adb18
+  RUNTIME_ELIGIBLE_PANEL.jsonl: 470cb143199a3554e069e665a0b72bc6e8e0b7b8340292214e2437bbf722d4f0
+
+Order 2.2 outputs:
+  ORDER_2_2_RUNTIME_RESULTS.jsonl: 9064dbe36ba5147002b65ce1910c26f43d2ba1867a9274d38d17b9c8f0674b4a
+  ORDER_2_2_DECISION_TRACE.jsonl: 63b0364476008272bafea21c7e23c643906e2add9c794209cebcbce708791dbf
+  ORDER_2_2_SUMMARY.json: 7234e06b4fcfdeb564ad85f72450e607534a9819c0fd23096c9cca037367b8f0
+  ORDER_2_2_CALL_PATH.md: 44f2994846defda8e86201940179d1d3405751b2652c826829bc2c026245ccda
+
+Preservation:
+  No Stockfish assets, parameters, UCI commands, parser, package dependencies,
+  lockfiles, original 90-position panel, frozen snapshots, or B1 scoring rules
+  were modified.
