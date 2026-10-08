@@ -1,0 +1,103 @@
+{
+  "protocol": {
+    "engine": "Stockfish 16",
+    "evaluation": "classical",
+    "threads": 1,
+    "multiPV": 1,
+    "depth": 16,
+    "worker": "fresh browser Web Worker per selected-move evaluation",
+    "uci": "go depth 16 searchmoves <move>",
+    "searchmovesSupported": true
+  },
+  "scorePerspective": "UCI score is expressed from the side-to-move perspective; both B0 and B1 searches use the identical FEN, so scores are directly comparable.",
+  "mateRule": "No mate score is converted to centipawns. For qualitative comparison only: a winning mate outranks any CP score; a CP score outranks a losing mate; among winning mates, smaller positive distance is better; among losing mates, larger absolute distance is better.",
+  "populations": {
+    "all75": {
+      "population": "all75",
+      "count": 75,
+      "numericCpPairCount": 69,
+      "meanReferenceDeltaCp": -14.53623188405797,
+      "medianReferenceDeltaCp": 0,
+      "minimumReferenceDeltaCp": -304,
+      "maximumReferenceDeltaCp": 107,
+      "positiveDeltaCount": 4,
+      "zeroDeltaCount": 50,
+      "negativeDeltaCount": 15,
+      "mateOrderGainCount": 0,
+      "mateOrderLossCount": 3,
+      "mateOrderNeutralCount": 3,
+      "scoreTypePairs": {
+        "CP->CP": 69,
+        "MATE->MATE": 4,
+        "MATE->CP": 2
+      }
+    },
+    "changed24": {
+      "population": "changed24",
+      "count": 24,
+      "numericCpPairCount": 21,
+      "meanReferenceDeltaCp": -47.76190476190476,
+      "medianReferenceDeltaCp": -27,
+      "minimumReferenceDeltaCp": -304,
+      "maximumReferenceDeltaCp": 107,
+      "positiveDeltaCount": 4,
+      "zeroDeltaCount": 2,
+      "negativeDeltaCount": 15,
+      "mateOrderGainCount": 0,
+      "mateOrderLossCount": 3,
+      "mateOrderNeutralCount": 0,
+      "scoreTypePairs": {
+        "CP->CP": 21,
+        "MATE->MATE": 1,
+        "MATE->CP": 2
+      }
+    },
+    "unchanged51": {
+      "population": "unchanged51",
+      "count": 51,
+      "numericCpPairCount": 48,
+      "meanReferenceDeltaCp": 0.0,
+      "medianReferenceDeltaCp": 0.0,
+      "minimumReferenceDeltaCp": 0,
+      "maximumReferenceDeltaCp": 0,
+      "positiveDeltaCount": 0,
+      "zeroDeltaCount": 48,
+      "negativeDeltaCount": 0,
+      "mateOrderGainCount": 0,
+      "mateOrderLossCount": 0,
+      "mateOrderNeutralCount": 3,
+      "scoreTypePairs": {
+        "CP->CP": 48,
+        "MATE->MATE": 3
+      }
+    }
+  },
+  "changedClassificationCounts": {
+    "B1_REFERENCE_NEUTRAL": 2,
+    "B1_REFERENCE_LOSS": 18,
+    "B1_REFERENCE_GAIN": 4
+  },
+  "order4AlignmentClassificationCounts": {
+    "WORSENING_ALIGNMENT": 14,
+    "IMPROVING_ALIGNMENT": 3,
+    "MAINTAINING_BOTH_MISALIGNED": 7
+  },
+  "stability": {
+    "positions": 75,
+    "B0ScoreStable": 75,
+    "B1ScoreStable": 75,
+    "B0BestmoveStable": 75,
+    "B1BestmoveStable": 75,
+    "rawRecords": 300,
+    "expectedRawRecords": 300
+  },
+  "invariants": {
+    "b1Hash": "af789a49439ce57be7ef1016992261490f0af306b7c90d2c045aa444c57d9cb0",
+    "additionalDecisionSearches": 0,
+    "candidateSnapshotsUnchanged": true,
+    "b0MovesUnchanged": true,
+    "b1MovesUnchanged": true,
+    "referenceWorkerIsolated": true,
+    "decisionPathUnchanged": true
+  }
+}

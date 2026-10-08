@@ -1,0 +1,11 @@
+src/node_modules/
+node_modules/
+*.log
+.DS_Store
+src/dist/order4/
+src/dist/order4_1/
+src/dist/order5_ref/
+src/dist/index.html
+src/dist/assets/
+
+src/android/

@@ -1,0 +1,19 @@
+{
+  "positions": 75,
+  "legacyB0Applied": 75,
+  "hybridB0Applied": 75,
+  "hybridB1Applied": 75,
+  "legacyVsHybridB0Different": 11,
+  "hybridB0VsB1Different": 24,
+  "hybridB0VsB1Same": 51,
+  "b1Rank1": 51,
+  "b1Rank2": 13,
+  "b1Rank3": 11,
+  "b1CandidateMembership": 75,
+  "b1LegallyApplied": 75,
+  "b1SelectedEqualsApplied": 75,
+  "b1Fallbacks": 0,
+  "b1AdditionalSearches": 0,
+  "hybridSnapshotPairsIdentical": 75,
+  "hybridCandidateSetPairsIdentical": 75
+}

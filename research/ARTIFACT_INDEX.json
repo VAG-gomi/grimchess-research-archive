@@ -1,0 +1,386 @@
+[
+  {
+    "file": "order19/ORDER_2_3_DECISION_TRACE.jsonl",
+    "purpose": "live-path decision trace",
+    "order": "Order 2.3",
+    "sha256": "fa80d3adc74263c9b08e7c7dd7a93de9cb098e35f7d8b5970580ba30be3b8097",
+    "source_relation": "raw trace",
+    "frozen": "true"
+  },
+  {
+    "file": "order19/ORDER_4_1_REFERENCE_SCORE_RESULTS.jsonl",
+    "purpose": "reference score results",
+    "order": "Order 4.1",
+    "sha256": "d2c0eeceac34a78953e6e3d2a8176a538a69a22d8fe77dc5cc87e860e3fc8303",
+    "source_relation": "raw result",
+    "frozen": "true"
+  },
+  {
+    "file": "order19/ORDER_5_ABLATION_RESULTS.jsonl",
+    "purpose": "ablation results",
+    "order": "Order 5",
+    "sha256": "e1d0cb3f594b5f84ede291639b613d85f74757673080506d6bdc2c7b7c508a1e",
+    "source_relation": "raw result",
+    "frozen": "true"
+  },
+  {
+    "file": "order19/ORDER_5_ABLATION_RESULTS_RUN2.jsonl",
+    "purpose": "ablation repeat",
+    "order": "Order 5",
+    "sha256": "b6a4775fba2b2fc7584fd072e218322eeb8a05c785aa96bd842a705c68395007",
+    "source_relation": "raw result",
+    "frozen": "true"
+  },
+  {
+    "file": "order19/ORDER_6_CRYPTO_MANIFEST.txt",
+    "purpose": "Order 6 source hashes",
+    "order": "Order 6",
+    "sha256": "d479204dfdbdc2912fc6e0b933725cd7f5876e30c0174b783104b0de7610b404",
+    "source_relation": "manifest",
+    "frozen": "true"
+  },
+  {
+    "file": "order19/ORDER_6_HISTORICAL_MODULE_AUDIT.md",
+    "purpose": "historical module audit",
+    "order": "Order 6",
+    "sha256": "1ab8b4a659fbb5523e797b914d707213c6619549d362ebe0d71eadcc303953ab",
+    "source_relation": "audit report",
+    "frozen": "true"
+  },
+  {
+    "file": "order19/RUNTIME_ELIGIBLE_PANEL.jsonl",
+    "purpose": "75-position eligible panel",
+    "order": "Orders 1.9.2\u20135",
+    "sha256": "470cb143199a3554e069e665a0b72bc6e8e0b7b8340292214e2437bbf722d4f0",
+    "source_relation": "raw frozen evidence",
+    "frozen": "true"
+  },
+  {
+    "file": "order19/candidate_snapshots.jsonl",
+    "purpose": "immutable candidate snapshots",
+    "order": "Order 1.9.2",
+    "sha256": "a0742f07a01d1d3008beee093a33daa7637ee374ebc03403d6e4f416c80c08ee",
+    "source_relation": "raw frozen evidence",
+    "frozen": "true"
+  },
+  {
+    "file": "order19/positions.json",
+    "purpose": "90-position panel",
+    "order": "Orders 1.9\u20134",
+    "sha256": "2b125fae5674146f2ae3d8b0ff7dd3d43932c9525c2b5f5693f77a69ba65bac3",
+    "source_relation": "raw panel",
+    "frozen": "true"
+  },
+  {
+    "file": "research/ARTIFACT_INDEX.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "85b0e8cec4ddea9b4e23ee60f57b6ec87c9a78fdde328ee56838a926544061ba",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/CLAIM_BOUNDARY.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "73385a1a7159ed03b8ecb7de5457236c124374c7b8656edb2574bcd7118607b6",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/DECISION_LOG.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "6a91787a00e0f3c5b57a0f33385943f285b634e5fe323088067cb1ec15d02fd4",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/EVIDENCE_LEDGER.md",
+    "purpose": "freeze archive control document",
+    "order": "6.5",
+    "sha256": "3795d9da88601993603e09e8a5e4bcef9fe140cd5e8f4691064256e849b90d98",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/EXPERIMENT_REGISTRY.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "e98734e202553bfdb373614546d0153fda0bebc448edd7772677b3c99689a513",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/MANUS_SESSION_ARCHIVE.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "bcaeeae0532c8a5f9d80c32a0aa4cf776db84feefcf79e1cc6f54f41912d9dd6",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/MASTER_RESEARCH_STATE.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "837057ca92357729e9481b660863a214e3ebba7509dd444e02f95fc0bd6e095a",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/NEW_MANUS_SESSION_BOOTSTRAP.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "17b42ef4ff15c0b9303541497743f32e9ddb20547a8753c2715871a8f91f6e78",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/ORDERS/ORDER_0.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "442bf5bdf29d1d75d7c4db25e6b5d16f3e938025a17e734639ae285c8734f204",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/ORDERS/ORDER_1.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "caeedf45d8bc8b75c176d9f5db130773f482cf0418614dc40e1cf324aaf53a00",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/ORDERS/ORDER_1_5.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "de45406383dd4a48745f6120b89981cbfd955a37e303e2b78bf198287fe4496d",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/ORDERS/ORDER_1_8.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "ae5685e5a1217fcb84c8eb7c385caafd63de466809d1aedb4e385f55def3262e",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/ORDERS/ORDER_1_9.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "7c0618f7040432df2f1a3b32d98f318ff6f4745f4f4b8f0c1e16c9040005c3b6",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/ORDERS/ORDER_1_9_1.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "2bcda381c52078ffae3eb7412762c07bb5a64f230fdc5a8e9892457225e71b04",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/ORDERS/ORDER_1_9_2.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "20978b5235e6a60b486c78e3e539808f993c50633cba75daeac2b9cf05a38f48",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/ORDERS/ORDER_2.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "60f44f81e409db15ce54535c03b4694059e78151f5191ddeab1139aeba614563",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/ORDERS/ORDER_2_1.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "628aa50d30d19aecd4b0584783febfc7338651e777bd86b9c608e6b7a4ec0b52",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/ORDERS/ORDER_2_2.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "39e2c65c9286ac81ea62d2757b8e7c0c8578746b94c0685d66c636617d6e28f1",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/ORDERS/ORDER_2_3.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "696f82fcb47062ff7d618e9fc974eda4ef3a43d579139da1482522a0da85a8a7",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/ORDERS/ORDER_3.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "92c197a5bd050975f0dc756dffaed383197ce56f44b9cde2e562f46569acfd41",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/ORDERS/ORDER_4.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "442db82740a405c768d39c42178aabf7b882fd1315df3424ae9d74b1eed9fa34",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/ORDERS/ORDER_4_1.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "ab87bbe061e846dd0a5b99992d0d007d513011618c609c603ad707f338408a73",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/ORDERS/ORDER_5.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "1fc6bafb8598479e70d475ff483668ca41ca82557e1e50345dcb9b9d9ce4a696",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/ORDERS/ORDER_6.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "e3ec3ba8b14e3e3e917d82b083085c0860a45195fd9ceb7650f36ae984649a30",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/ORDERS/ORDER_6_5.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "9eddb3b720ced6053af3904ed6ecf0612f130ef041cc9fb1d824bbcdbc57a214",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/ORDERS/ORDER_7_NOT_EXECUTED.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "18482886c1e1513ff9e665f41b1d73b3f53a77e6c3fce963f08ee81468121e00",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/PROVENANCE/environment.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "32ed8096b6bf6ceecf51588761b0bc6747c19eb5dcec8a4fb635858563cd5586",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/PROVENANCE/repository-history.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "fa23d17db24caf92323bcfe419d4e072b15ef27e89a14846c814f5df33cddf6b",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/PROVENANCE/source-manifest.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "fb3def604cdf48ee340f51c62439f4a4259460f352cea983ebd1c3750d4f3449",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/README.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "2c593744d08cc0a30685e817544992e2fc831e3855ee71985275da2bec2fe84f",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/RESEARCH_FREEZE_ORDER_6_REPORT.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "d8f90bbeed0f4704fe768c4b2fd04494f45d4a97c1105773a8036424d992a120",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/RESEARCH_TIMELINE.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "d50b607a33b85dab738dfa2f9e68f201d3414bcd8c9f15dad679f3681727ff27",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/SESSION_HANDOFF.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "4c917d49e2ff9396ee860a8c42d28df657f7f5b0d4cb2ee3d0c54a78525a8d37",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "research/UNRESOLVED_QUESTIONS.md",
+    "purpose": "freeze archive artifact",
+    "order": "6.5",
+    "sha256": "2970b4d7ff7c5fa120ec9509f13efb989c816cc9b46a18f55a23c7c553a45244",
+    "source_relation": "archive",
+    "frozen": true
+  },
+  {
+    "file": "src/package-lock.json",
+    "purpose": "npm lockfile",
+    "order": "Order 1.5",
+    "sha256": "7c7ee7ded25b6c43159eca1f064c00392ed9935683fd3a42aafd1322974fb0e5",
+    "source_relation": "synthetic build",
+    "frozen": "true"
+  },
+  {
+    "file": "src/package.json",
+    "purpose": "declared package configuration",
+    "order": "Order 1.5",
+    "sha256": "8dea622939b15e6913efdc02bb20dffe3c6d457bd86d6745daa6bfa48633c8af",
+    "source_relation": "synthetic build",
+    "frozen": "true"
+  },
+  {
+    "file": "src/pnpm-lock.yaml",
+    "purpose": "pnpm lockfile",
+    "order": "Order 1.5",
+    "sha256": "35763217e08d637b74a2617415ec9dc178fc17c3323708a1497e352d415f4748",
+    "source_relation": "synthetic build",
+    "frozen": "true"
+  },
+  {
+    "file": "src/src/simulator/GrimHybridSelector.ts",
+    "purpose": "B1-FROZEN-001 selector",
+    "order": "Orders 2\u20135",
+    "sha256": "af789a49439ce57be7ef1016992261490f0af306b7c90d2c045aa444c57d9cb0",
+    "source_relation": "synthetic implementation",
+    "frozen": "true"
+  },
+  {
+    "file": "src/src/simulator/StockfishAdapter.ts",
+    "purpose": "Stockfish communication adapter",
+    "order": "Orders 1\u20136",
+    "sha256": "c2ae1750d7f9f2edc82e6f2d45538d28ba4786380caf234737fcb42ab0051f55",
+    "source_relation": "synthetic implementation",
+    "frozen": "true"
+  }
+]

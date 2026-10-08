@@ -1,0 +1,85 @@
+{
+  "variants": {
+    "B1-ABL-CAPTURE-001": {
+      "positions": 75,
+      "ablationEqualsB1": 53,
+      "ablationEqualsB0": 44,
+      "ablationDiffersB1": 22,
+      "ablationDiffersB0": 31,
+      "rank1": 44,
+      "rank2": 17,
+      "rank3": 14,
+      "affectedPositions": 22,
+      "featureInterventionRate": 0.29333333333333333,
+      "deterministic": true
+    },
+    "B1-ABL-PROMOTION-001": {
+      "positions": 75,
+      "ablationEqualsB1": 75,
+      "ablationEqualsB0": 51,
+      "ablationDiffersB1": 0,
+      "ablationDiffersB0": 24,
+      "rank1": 51,
+      "rank2": 13,
+      "rank3": 11,
+      "affectedPositions": 0,
+      "featureInterventionRate": 0,
+      "deterministic": true
+    },
+    "B1-ABL-CHECK-001": {
+      "positions": 75,
+      "ablationEqualsB1": 64,
+      "ablationEqualsB0": 56,
+      "ablationDiffersB1": 11,
+      "ablationDiffersB0": 19,
+      "rank1": 56,
+      "rank2": 12,
+      "rank3": 7,
+      "affectedPositions": 11,
+      "featureInterventionRate": 0.14666666666666667,
+      "deterministic": true
+    },
+    "B1-ABL-CASTLE-001": {
+      "positions": 75,
+      "ablationEqualsB1": 75,
+      "ablationEqualsB0": 51,
+      "ablationDiffersB1": 0,
+      "ablationDiffersB0": 24,
+      "rank1": 51,
+      "rank2": 13,
+      "rank3": 11,
+      "affectedPositions": 0,
+      "featureInterventionRate": 0,
+      "deterministic": true
+    },
+    "B1-ABL-CENTRAL-001": {
+      "positions": 75,
+      "ablationEqualsB1": 68,
+      "ablationEqualsB0": 54,
+      "ablationDiffersB1": 7,
+      "ablationDiffersB0": 21,
+      "rank1": 54,
+      "rank2": 12,
+      "rank3": 9,
+      "affectedPositions": 7,
+      "featureInterventionRate": 0.09333333333333334,
+      "deterministic": true
+    },
+    "B1-ABL-DEVELOPMENT-001": {
+      "positions": 75,
+      "ablationEqualsB1": 72,
+      "ablationEqualsB0": 54,
+      "ablationDiffersB1": 3,
+      "ablationDiffersB0": 21,
+      "rank1": 54,
+      "rank2": 11,
+      "rank3": 10,
+      "affectedPositions": 3,
+      "featureInterventionRate": 0.04,
+      "deterministic": true
+    }
+  },
+  "all450Deterministic": true,
+  "deterministicRecords": 450,
+  "totalRecords": 450
+}

@@ -1,0 +1,808 @@
+{
+  "label": "SUBSTRATE_RELATIVE_EVALUATION_DELTA",
+  "scoreBasis": "stored classical Stockfish candidate scores; observational only",
+  "b1ImplementationIdentifier": "B1-FROZEN-001",
+  "b1ImplementationHash": "af789a49439ce57be7ef1016992261490f0af306b7c90d2c045aa444c57d9cb0",
+  "all75": {
+    "n": 75,
+    "mean": -0.5466666666666666,
+    "median": 0,
+    "minimum": -307,
+    "maximum": 660,
+    "sum": -41
+  },
+  "changed24": {
+    "n": 24,
+    "mean": -1.7083333333333333,
+    "median": -12.5,
+    "minimum": -307,
+    "maximum": 660,
+    "sum": -41
+  },
+  "unchanged51": {
+    "n": 51,
+    "mean": 0,
+    "median": 0,
+    "minimum": 0,
+    "maximum": 0,
+    "sum": 0
+  },
+  "changedPositionIds": [
+    "defensive-02",
+    "dynamic-04",
+    "dynamic-06",
+    "dynamic-08",
+    "dynamic-10",
+    "endgame-01",
+    "endgame-09",
+    "endgame-10",
+    "endgame-15",
+    "positional-trap-01",
+    "positional-trap-06",
+    "positional-trap-09",
+    "strategic-01",
+    "strategic-10",
+    "strategic-18",
+    "tactical-01",
+    "tactical-03",
+    "tactical-04",
+    "tactical-08",
+    "tactical-10",
+    "tactical-13",
+    "tactical-16",
+    "tactical-17",
+    "tactical-20"
+  ],
+  "perPosition": [
+    {
+      "positionId": "defensive-02",
+      "category": "defensive",
+      "changed": true,
+      "b0Move": "f2e1",
+      "b1Move": "f2e2",
+      "b0StockfishScore": 0,
+      "b1StockfishScore": 0,
+      "delta": 0
+    },
+    {
+      "positionId": "defensive-08",
+      "category": "defensive",
+      "changed": false,
+      "b0Move": "e2e1q",
+      "b1Move": "e2e1q",
+      "b0StockfishScore": 0,
+      "b1StockfishScore": 0,
+      "delta": 0
+    },
+    {
+      "positionId": "defensive-11",
+      "category": "defensive",
+      "changed": false,
+      "b0Move": "g3f2",
+      "b1Move": "g3f2",
+      "b0StockfishScore": 0,
+      "b1StockfishScore": 0,
+      "delta": 0
+    },
+    {
+      "positionId": "dynamic-01",
+      "category": "dynamic",
+      "changed": false,
+      "b0Move": "e1e2",
+      "b1Move": "e1e2",
+      "b0StockfishScore": 357,
+      "b1StockfishScore": 357,
+      "delta": 0
+    },
+    {
+      "positionId": "dynamic-02",
+      "category": "dynamic",
+      "changed": false,
+      "b0Move": "g5h4",
+      "b1Move": "g5h4",
+      "b0StockfishScore": -17,
+      "b1StockfishScore": -17,
+      "delta": 0
+    },
+    {
+      "positionId": "dynamic-03",
+      "category": "dynamic",
+      "changed": false,
+      "b0Move": "c1b3",
+      "b1Move": "c1b3",
+      "b0StockfishScore": 60,
+      "b1StockfishScore": 60,
+      "delta": 0
+    },
+    {
+      "positionId": "dynamic-04",
+      "category": "dynamic",
+      "changed": true,
+      "b0Move": "f6g5",
+      "b1Move": "f4d3",
+      "b0StockfishScore": -642,
+      "b1StockfishScore": -729,
+      "delta": -87
+    },
+    {
+      "positionId": "dynamic-05",
+      "category": "dynamic",
+      "changed": false,
+      "b0Move": "g4h5",
+      "b1Move": "g4h5",
+      "b0StockfishScore": 194,
+      "b1StockfishScore": 194,
+      "delta": 0
+    },
+    {
+      "positionId": "dynamic-06",
+      "category": "dynamic",
+      "changed": true,
+      "b0Move": "h7g5",
+      "b1Move": "f1e1",
+      "b0StockfishScore": -757,
+      "b1StockfishScore": -761,
+      "delta": -4
+    },
+    {
+      "positionId": "dynamic-07",
+      "category": "dynamic",
+      "changed": false,
+      "b0Move": "d6f4",
+      "b1Move": "d6f4",
+      "b0StockfishScore": 3,
+      "b1StockfishScore": 3,
+      "delta": 0
+    },
+    {
+      "positionId": "dynamic-08",
+      "category": "dynamic",
+      "changed": true,
+      "b0Move": "d2b4",
+      "b1Move": "b5c6",
+      "b0StockfishScore": 469,
+      "b1StockfishScore": 162,
+      "delta": -307
+    },
+    {
+      "positionId": "dynamic-09",
+      "category": "dynamic",
+      "changed": false,
+      "b0Move": "f8h6",
+      "b1Move": "f8h6",
+      "b0StockfishScore": 387,
+      "b1StockfishScore": 387,
+      "delta": 0
+    },
+    {
+      "positionId": "dynamic-10",
+      "category": "dynamic",
+      "changed": true,
+      "b0Move": "h4f3",
+      "b1Move": "h4g6",
+      "b0StockfishScore": -208,
+      "b1StockfishScore": -371,
+      "delta": -163
+    },
+    {
+      "positionId": "endgame-01",
+      "category": "endgame",
+      "changed": true,
+      "b0Move": "e4e3",
+      "b1Move": "e4d4",
+      "b0StockfishScore": 3118,
+      "b1StockfishScore": 3113,
+      "delta": -5
+    },
+    {
+      "positionId": "endgame-02",
+      "category": "endgame",
+      "changed": false,
+      "b0Move": "c6d5",
+      "b1Move": "c6d5",
+      "b0StockfishScore": 0,
+      "b1StockfishScore": 0,
+      "delta": 0
+    },
+    {
+      "positionId": "endgame-04",
+      "category": "endgame",
+      "changed": false,
+      "b0Move": "a5b3",
+      "b1Move": "a5b3",
+      "b0StockfishScore": 0,
+      "b1StockfishScore": 0,
+      "delta": 0
+    },
+    {
+      "positionId": "endgame-05",
+      "category": "endgame",
+      "changed": false,
+      "b0Move": "c1c3",
+      "b1Move": "c1c3",
+      "b0StockfishScore": 3041,
+      "b1StockfishScore": 3041,
+      "delta": 0
+    },
+    {
+      "positionId": "endgame-06",
+      "category": "endgame",
+      "changed": false,
+      "b0Move": "b7c8",
+      "b1Move": "b7c8",
+      "b0StockfishScore": -3007,
+      "b1StockfishScore": -3007,
+      "delta": 0
+    },
+    {
+      "positionId": "endgame-07",
+      "category": "endgame",
+      "changed": false,
+      "b0Move": "e4e5",
+      "b1Move": "e4e5",
+      "b0StockfishScore": 0,
+      "b1StockfishScore": 0,
+      "delta": 0
+    },
+    {
+      "positionId": "endgame-09",
+      "category": "endgame",
+      "changed": true,
+      "b0Move": "c6b4",
+      "b1Move": "c6d4",
+      "b0StockfishScore": 0,
+      "b1StockfishScore": 0,
+      "delta": 0
+    },
+    {
+      "positionId": "endgame-10",
+      "category": "endgame",
+      "changed": true,
+      "b0Move": "c2g2",
+      "b1Move": "c2h2",
+      "b0StockfishScore": 3075,
+      "b1StockfishScore": 3026,
+      "delta": -49
+    },
+    {
+      "positionId": "endgame-11",
+      "category": "endgame",
+      "changed": false,
+      "b0Move": "c6d7",
+      "b1Move": "c6d7",
+      "b0StockfishScore": -3013,
+      "b1StockfishScore": -3013,
+      "delta": 0
+    },
+    {
+      "positionId": "endgame-12",
+      "category": "endgame",
+      "changed": false,
+      "b0Move": "e4e5",
+      "b1Move": "e4e5",
+      "b0StockfishScore": 0,
+      "b1StockfishScore": 0,
+      "delta": 0
+    },
+    {
+      "positionId": "endgame-14",
+      "category": "endgame",
+      "changed": false,
+      "b0Move": "a2c1",
+      "b1Move": "a2c1",
+      "b0StockfishScore": 0,
+      "b1StockfishScore": 0,
+      "delta": 0
+    },
+    {
+      "positionId": "endgame-15",
+      "category": "endgame",
+      "changed": true,
+      "b0Move": "g1f2",
+      "b1Move": "e2e7",
+      "b0StockfishScore": 3060,
+      "b1StockfishScore": 3034,
+      "delta": -26
+    },
+    {
+      "positionId": "positional-trap-01",
+      "category": "positional-trap",
+      "changed": true,
+      "b0Move": "e4e5",
+      "b1Move": "g6h8",
+      "b0StockfishScore": 4,
+      "b1StockfishScore": 664,
+      "delta": 660
+    },
+    {
+      "positionId": "positional-trap-02",
+      "category": "positional-trap",
+      "changed": false,
+      "b0Move": "d5c4",
+      "b1Move": "d5c4",
+      "b0StockfishScore": 264,
+      "b1StockfishScore": 264,
+      "delta": 0
+    },
+    {
+      "positionId": "positional-trap-03",
+      "category": "positional-trap",
+      "changed": false,
+      "b0Move": "f4e5",
+      "b1Move": "f4e5",
+      "b0StockfishScore": 250,
+      "b1StockfishScore": 250,
+      "delta": 0
+    },
+    {
+      "positionId": "positional-trap-04",
+      "category": "positional-trap",
+      "changed": false,
+      "b0Move": "c6b5",
+      "b1Move": "c6b5",
+      "b0StockfishScore": -81,
+      "b1StockfishScore": -81,
+      "delta": 0
+    },
+    {
+      "positionId": "positional-trap-05",
+      "category": "positional-trap",
+      "changed": false,
+      "b0Move": "c7a6",
+      "b1Move": "c7a6",
+      "b0StockfishScore": 25,
+      "b1StockfishScore": 25,
+      "delta": 0
+    },
+    {
+      "positionId": "positional-trap-06",
+      "category": "positional-trap",
+      "changed": true,
+      "b0Move": "b4a5",
+      "b1Move": "a4c6",
+      "b0StockfishScore": 444,
+      "b1StockfishScore": 236,
+      "delta": -208
+    },
+    {
+      "positionId": "positional-trap-07",
+      "category": "positional-trap",
+      "changed": false,
+      "b0Move": "d6e5",
+      "b1Move": "d6e5",
+      "b0StockfishScore": 0,
+      "b1StockfishScore": 0,
+      "delta": 0
+    },
+    {
+      "positionId": "positional-trap-08",
+      "category": "positional-trap",
+      "changed": false,
+      "b0Move": "f5h5",
+      "b1Move": "f5h5",
+      "b0StockfishScore": 271,
+      "b1StockfishScore": 271,
+      "delta": 0
+    },
+    {
+      "positionId": "positional-trap-09",
+      "category": "positional-trap",
+      "changed": true,
+      "b0Move": "h5g4",
+      "b1Move": "b4c3",
+      "b0StockfishScore": 77,
+      "b1StockfishScore": 77,
+      "delta": 0
+    },
+    {
+      "positionId": "positional-trap-10",
+      "category": "positional-trap",
+      "changed": false,
+      "b0Move": "d2c3",
+      "b1Move": "d2c3",
+      "b0StockfishScore": -63,
+      "b1StockfishScore": -63,
+      "delta": 0
+    },
+    {
+      "positionId": "strategic-01",
+      "category": "strategic",
+      "changed": true,
+      "b0Move": "e4e5",
+      "b1Move": "g6h8",
+      "b0StockfishScore": 4,
+      "b1StockfishScore": 575,
+      "delta": 571
+    },
+    {
+      "positionId": "strategic-02",
+      "category": "strategic",
+      "changed": false,
+      "b0Move": "d5c4",
+      "b1Move": "d5c4",
+      "b0StockfishScore": 209,
+      "b1StockfishScore": 209,
+      "delta": 0
+    },
+    {
+      "positionId": "strategic-03",
+      "category": "strategic",
+      "changed": false,
+      "b0Move": "a3d6",
+      "b1Move": "a3d6",
+      "b0StockfishScore": 211,
+      "b1StockfishScore": 211,
+      "delta": 0
+    },
+    {
+      "positionId": "strategic-04",
+      "category": "strategic",
+      "changed": false,
+      "b0Move": "c6b5",
+      "b1Move": "c6b5",
+      "b0StockfishScore": -131,
+      "b1StockfishScore": -131,
+      "delta": 0
+    },
+    {
+      "positionId": "strategic-05",
+      "category": "strategic",
+      "changed": false,
+      "b0Move": "e8f6",
+      "b1Move": "e8f6",
+      "b0StockfishScore": -683,
+      "b1StockfishScore": -683,
+      "delta": 0
+    },
+    {
+      "positionId": "strategic-06",
+      "category": "strategic",
+      "changed": false,
+      "b0Move": "c6d7",
+      "b1Move": "c6d7",
+      "b0StockfishScore": -376,
+      "b1StockfishScore": -376,
+      "delta": 0
+    },
+    {
+      "positionId": "strategic-07",
+      "category": "strategic",
+      "changed": false,
+      "b0Move": "d5c4",
+      "b1Move": "d5c4",
+      "b0StockfishScore": 642,
+      "b1StockfishScore": 642,
+      "delta": 0
+    },
+    {
+      "positionId": "strategic-08",
+      "category": "strategic",
+      "changed": false,
+      "b0Move": "b5c6",
+      "b1Move": "b5c6",
+      "b0StockfishScore": 226,
+      "b1StockfishScore": 226,
+      "delta": 0
+    },
+    {
+      "positionId": "strategic-09",
+      "category": "strategic",
+      "changed": false,
+      "b0Move": "d5f4",
+      "b1Move": "d5f4",
+      "b0StockfishScore": 509,
+      "b1StockfishScore": 509,
+      "delta": 0
+    },
+    {
+      "positionId": "strategic-10",
+      "category": "strategic",
+      "changed": true,
+      "b0Move": "h4f3",
+      "b1Move": "h4g6",
+      "b0StockfishScore": -90,
+      "b1StockfishScore": -267,
+      "delta": -177
+    },
+    {
+      "positionId": "strategic-11",
+      "category": "strategic",
+      "changed": false,
+      "b0Move": "f3h5",
+      "b1Move": "f3h5",
+      "b0StockfishScore": 3,
+      "b1StockfishScore": 3,
+      "delta": 0
+    },
+    {
+      "positionId": "strategic-12",
+      "category": "strategic",
+      "changed": false,
+      "b0Move": "e6f5",
+      "b1Move": "e6f5",
+      "b0StockfishScore": -314,
+      "b1StockfishScore": -314,
+      "delta": 0
+    },
+    {
+      "positionId": "strategic-13",
+      "category": "strategic",
+      "changed": false,
+      "b0Move": "b4d6",
+      "b1Move": "b4d6",
+      "b0StockfishScore": -8,
+      "b1StockfishScore": -8,
+      "delta": 0
+    },
+    {
+      "positionId": "strategic-14",
+      "category": "strategic",
+      "changed": false,
+      "b0Move": "f4g2",
+      "b1Move": "f4g2",
+      "b0StockfishScore": -253,
+      "b1StockfishScore": -253,
+      "delta": 0
+    },
+    {
+      "positionId": "strategic-15",
+      "category": "strategic",
+      "changed": false,
+      "b0Move": "d3h7",
+      "b1Move": "d3h7",
+      "b0StockfishScore": 1,
+      "b1StockfishScore": 1,
+      "delta": 0
+    },
+    {
+      "positionId": "strategic-16",
+      "category": "strategic",
+      "changed": false,
+      "b0Move": "c1d2",
+      "b1Move": "c1d2",
+      "b0StockfishScore": 382,
+      "b1StockfishScore": 382,
+      "delta": 0
+    },
+    {
+      "positionId": "strategic-17",
+      "category": "strategic",
+      "changed": false,
+      "b0Move": "c5d3",
+      "b1Move": "c5d3",
+      "b0StockfishScore": 437,
+      "b1StockfishScore": 437,
+      "delta": 0
+    },
+    {
+      "positionId": "strategic-18",
+      "category": "strategic",
+      "changed": true,
+      "b0Move": "f3e5",
+      "b1Move": "b5d7",
+      "b0StockfishScore": -153,
+      "b1StockfishScore": -259,
+      "delta": -106
+    },
+    {
+      "positionId": "strategic-19",
+      "category": "strategic",
+      "changed": false,
+      "b0Move": "e4d3",
+      "b1Move": "e4d3",
+      "b0StockfishScore": -88,
+      "b1StockfishScore": -88,
+      "delta": 0
+    },
+    {
+      "positionId": "strategic-20",
+      "category": "strategic",
+      "changed": false,
+      "b0Move": "d7c5",
+      "b1Move": "d7c5",
+      "b0StockfishScore": -323,
+      "b1StockfishScore": -323,
+      "delta": 0
+    },
+    {
+      "positionId": "tactical-01",
+      "category": "tactical",
+      "changed": true,
+      "b0Move": "c2c4",
+      "b1Move": "b1c3",
+      "b0StockfishScore": 50,
+      "b1StockfishScore": 45,
+      "delta": -5
+    },
+    {
+      "positionId": "tactical-02",
+      "category": "tactical",
+      "changed": false,
+      "b0Move": "f5e4",
+      "b1Move": "f5e4",
+      "b0StockfishScore": 199,
+      "b1StockfishScore": 199,
+      "delta": 0
+    },
+    {
+      "positionId": "tactical-03",
+      "category": "tactical",
+      "changed": true,
+      "b0Move": "d2d4",
+      "b1Move": "c4d5",
+      "b0StockfishScore": -74,
+      "b1StockfishScore": -88,
+      "delta": -14
+    },
+    {
+      "positionId": "tactical-04",
+      "category": "tactical",
+      "changed": true,
+      "b0Move": "e7e6",
+      "b1Move": "a6c7",
+      "b0StockfishScore": 243,
+      "b1StockfishScore": 232,
+      "delta": -11
+    },
+    {
+      "positionId": "tactical-05",
+      "category": "tactical",
+      "changed": false,
+      "b0Move": "h4g5",
+      "b1Move": "h4g5",
+      "b0StockfishScore": 715,
+      "b1StockfishScore": 715,
+      "delta": 0
+    },
+    {
+      "positionId": "tactical-06",
+      "category": "tactical",
+      "changed": false,
+      "b0Move": "d3d4",
+      "b1Move": "d3d4",
+      "b0StockfishScore": 76,
+      "b1StockfishScore": 76,
+      "delta": 0
+    },
+    {
+      "positionId": "tactical-07",
+      "category": "tactical",
+      "changed": false,
+      "b0Move": "f5e4",
+      "b1Move": "f5e4",
+      "b0StockfishScore": 238,
+      "b1StockfishScore": 238,
+      "delta": 0
+    },
+    {
+      "positionId": "tactical-08",
+      "category": "tactical",
+      "changed": true,
+      "b0Move": "f1g2",
+      "b1Move": "e3e4",
+      "b0StockfishScore": -672,
+      "b1StockfishScore": -715,
+      "delta": -43
+    },
+    {
+      "positionId": "tactical-09",
+      "category": "tactical",
+      "changed": false,
+      "b0Move": "g5f4",
+      "b1Move": "g5f4",
+      "b0StockfishScore": 279,
+      "b1StockfishScore": 279,
+      "delta": 0
+    },
+    {
+      "positionId": "tactical-10",
+      "category": "tactical",
+      "changed": true,
+      "b0Move": "b1a3",
+      "b1Move": "e2e3",
+      "b0StockfishScore": -58,
+      "b1StockfishScore": -63,
+      "delta": -5
+    },
+    {
+      "positionId": "tactical-11",
+      "category": "tactical",
+      "changed": false,
+      "b0Move": "e4d5",
+      "b1Move": "e4d5",
+      "b0StockfishScore": 74,
+      "b1StockfishScore": 74,
+      "delta": 0
+    },
+    {
+      "positionId": "tactical-12",
+      "category": "tactical",
+      "changed": false,
+      "b0Move": "e5c6",
+      "b1Move": "e5c6",
+      "b0StockfishScore": 91,
+      "b1StockfishScore": 91,
+      "delta": 0
+    },
+    {
+      "positionId": "tactical-13",
+      "category": "tactical",
+      "changed": true,
+      "b0Move": "c1b2",
+      "b1Move": "f4g5",
+      "b0StockfishScore": 22,
+      "b1StockfishScore": 0,
+      "delta": -22
+    },
+    {
+      "positionId": "tactical-14",
+      "category": "tactical",
+      "changed": false,
+      "b0Move": "c6d4",
+      "b1Move": "c6d4",
+      "b0StockfishScore": 205,
+      "b1StockfishScore": 205,
+      "delta": 0
+    },
+    {
+      "positionId": "tactical-15",
+      "category": "tactical",
+      "changed": false,
+      "b0Move": "c5b6",
+      "b1Move": "c5b6",
+      "b0StockfishScore": -108,
+      "b1StockfishScore": -108,
+      "delta": 0
+    },
+    {
+      "positionId": "tactical-16",
+      "category": "tactical",
+      "changed": true,
+      "b0Move": "f1g2",
+      "b1Move": "e2e4",
+      "b0StockfishScore": -4,
+      "b1StockfishScore": -40,
+      "delta": -36
+    },
+    {
+      "positionId": "tactical-17",
+      "category": "tactical",
+      "changed": true,
+      "b0Move": "d7d5",
+      "b1Move": "a3b2",
+      "b0StockfishScore": -13,
+      "b1StockfishScore": -17,
+      "delta": -4
+    },
+    {
+      "positionId": "tactical-18",
+      "category": "tactical",
+      "changed": false,
+      "b0Move": "g5f7",
+      "b1Move": "g5f7",
+      "b0StockfishScore": 49,
+      "b1StockfishScore": 49,
+      "delta": 0
+    },
+    {
+      "positionId": "tactical-19",
+      "category": "tactical",
+      "changed": false,
+      "b0Move": "b8c6",
+      "b1Move": "b8c6",
+      "b0StockfishScore": -49,
+      "b1StockfishScore": -49,
+      "delta": 0
+    },
+    {
+      "positionId": "tactical-20",
+      "category": "tactical",
+      "changed": true,
+      "b0Move": "d1c2",
+      "b1Move": "g4f5",
+      "b0StockfishScore": 45,
+      "b1StockfishScore": 45,
+      "delta": 0
+    }
+  ]
+}

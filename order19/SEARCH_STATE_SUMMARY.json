@@ -1,0 +1,77 @@
+{
+  "conditionSummary": {
+    "S1-fresh-worker": {
+      "positions": 90,
+      "runs": 2,
+      "records": 180,
+      "errors": 0,
+      "bestmoveStableAcrossRepeats": 90,
+      "candidateSequenceStableAcrossRepeats": 90,
+      "scoreStableAcrossRepeats": 90,
+      "actualDepthAll8": true
+    },
+    "S2-persistent-worker": {
+      "positions": 90,
+      "runs": 2,
+      "records": 180,
+      "errors": 0,
+      "bestmoveStableAcrossRepeats": 90,
+      "candidateSequenceStableAcrossRepeats": 90,
+      "scoreStableAcrossRepeats": 90,
+      "actualDepthAll8": true
+    },
+    "H0-persistent-no-clear-hash": {
+      "positions": 90,
+      "runs": 2,
+      "records": 180,
+      "errors": 0,
+      "bestmoveStableAcrossRepeats": 90,
+      "candidateSequenceStableAcrossRepeats": 90,
+      "scoreStableAcrossRepeats": 90,
+      "actualDepthAll8": true
+    },
+    "H1-persistent-clear-hash": {
+      "positions": 90,
+      "runs": 2,
+      "records": 180,
+      "errors": 0,
+      "bestmoveStableAcrossRepeats": 90,
+      "candidateSequenceStableAcrossRepeats": 90,
+      "scoreStableAcrossRepeats": 90,
+      "actualDepthAll8": true
+    }
+  },
+  "S1_vs_S2": {
+    "1": {
+      "bestmoveSame": 74,
+      "candidateSequenceSame": 41
+    },
+    "2": {
+      "bestmoveSame": 74,
+      "candidateSequenceSame": 41
+    }
+  },
+  "H0_vs_H1": {
+    "1": {
+      "bestmoveSame": 74,
+      "candidateSequenceSame": 41
+    },
+    "2": {
+      "bestmoveSame": 74,
+      "candidateSequenceSame": 41
+    }
+  },
+  "S2_vs_H0": {
+    "1": {
+      "bestmoveSame": 90,
+      "candidateSequenceSame": 90
+    },
+    "2": {
+      "bestmoveSame": 90,
+      "candidateSequenceSame": 90
+    }
+  },
+  "clearHashSupported": true,
+  "searchStateEffect": "OBSERVED",
+  "searchStateCause": "UNRESOLVED"
+}

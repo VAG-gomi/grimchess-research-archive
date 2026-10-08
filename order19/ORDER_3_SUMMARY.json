@@ -1,0 +1,99 @@
+{
+  "identifier": "B1-FROZEN-001",
+  "b1ImplementationHash": "af789a49439ce57be7ef1016992261490f0af306b7c90d2c045aa444c57d9cb0",
+  "population": 75,
+  "changed": 24,
+  "retained": 51,
+  "selectionDistribution": {
+    "population": 75,
+    "counts": {
+      "rank1": 51,
+      "rank2": 13,
+      "rank3": 11
+    },
+    "probabilities": {
+      "rank1": 0.68,
+      "rank2": 0.17333333333333334,
+      "rank3": 0.14666666666666667
+    },
+    "changed": 24,
+    "retained": 51,
+    "b1ImplementationIdentifier": "B1-FROZEN-001",
+    "b1ImplementationHash": "af789a49439ce57be7ef1016992261490f0af306b7c90d2c045aa444c57d9cb0"
+  },
+  "externalScoreMaximum": 75,
+  "invariants": {
+    "candidateMembership": "75/75",
+    "legalApplication": "75/75",
+    "selectedEqualsApplied": "75/75",
+    "additionalStockfishSearches": 0,
+    "snapshotIdentityPreserved": "75/75",
+    "candidateSetIdentityPreserved": "75/75",
+    "determinism": "75/75",
+    "b1Fallback": 0
+  },
+  "categoryRows": {
+    "defensive": {
+      "numberTested": 3,
+      "numberChanged": 1,
+      "percentageChanged": 0.3333333333333333
+    },
+    "dynamic": {
+      "numberTested": 10,
+      "numberChanged": 4,
+      "percentageChanged": 0.4
+    },
+    "endgame": {
+      "numberTested": 12,
+      "numberChanged": 4,
+      "percentageChanged": 0.3333333333333333
+    },
+    "positional-trap": {
+      "numberTested": 10,
+      "numberChanged": 3,
+      "percentageChanged": 0.3
+    },
+    "strategic": {
+      "numberTested": 20,
+      "numberChanged": 3,
+      "percentageChanged": 0.15
+    },
+    "tactical": {
+      "numberTested": 20,
+      "numberChanged": 9,
+      "percentageChanged": 0.45
+    }
+  },
+  "changedFeatureCounts": {
+    "capture": 13,
+    "check": 9,
+    "central destination": 6,
+    "development": 5
+  },
+  "substrateDeltaStats": {
+    "all75": {
+      "n": 75,
+      "mean": -0.5466666666666666,
+      "median": 0,
+      "minimum": -307,
+      "maximum": 660,
+      "sum": -41
+    },
+    "changed24": {
+      "n": 24,
+      "mean": -1.7083333333333333,
+      "median": -12.5,
+      "minimum": -307,
+      "maximum": 660,
+      "sum": -41
+    },
+    "unchanged51": {
+      "n": 51,
+      "mean": 0,
+      "median": 0,
+      "minimum": 0,
+      "maximum": 0,
+      "sum": 0
+    }
+  }
+}

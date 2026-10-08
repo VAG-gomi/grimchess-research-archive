@@ -1,0 +1,97 @@
+{
+  "auditRule": "Implemented is not executed; executed is not causally shown to influence the final move.",
+  "modules": {
+    "PredictionMap": {
+      "implemented": true,
+      "runtimeCalled": true,
+      "runtimeCalledBeforeMove": true,
+      "runtimeCalledAfterMove": true,
+      "actuallyInfluencedMove": false,
+      "historicalTiming": "BEFORE_MOVE for a future observed move; not shown before immediate bot selection",
+      "historicalCausalStatus": "PRE_DECISION_SUPPORT",
+      "candidateSelection": "CAN_RANK",
+      "primaryFeasibility": "PARTIALLY_FEASIBLE",
+      "evidenceConfidence": "HIGH",
+      "sourceLocations": ["old src/App.tsx:182-185,278-282,318-323", "f1 src/src/App.tsx:209-213,352-355,395-400", "src/simulator/paradox/PredictionMap.ts:23-71"]
+    },
+    "ParadoxEngine": {
+      "implemented": true,
+      "runtimeCalled": true,
+      "runtimeCalledBeforeMove": true,
+      "runtimeCalledAfterMove": true,
+      "actuallyInfluencedMove": false,
+      "historicalTiming": "BOTH: beginPosition before future observation; observeMove after action",
+      "historicalCausalStatus": "POST_DECISION_ANALYSIS",
+      "candidateSelection": "UNKNOWN",
+      "primaryFeasibility": "PARTIALLY_FEASIBLE",
+      "evidenceConfidence": "HIGH",
+      "sourceLocations": ["old src/App.tsx:162,182-185,278-288,318-323", "src/simulator/paradox/ParadoxEngine.ts:30-69"]
+    },
+    "ForceModel": {
+      "implemented": true,
+      "runtimeCalled": true,
+      "runtimeCalledBeforeMove": false,
+      "runtimeCalledAfterMove": true,
+      "actuallyInfluencedMove": false,
+      "historicalTiming": "AFTER_MOVE",
+      "historicalCausalStatus": "STATE_UPDATE_ONLY",
+      "candidateSelection": "CANNOT_SELECT",
+      "primaryFeasibility": "NOT_FEASIBLE",
+      "evidenceConfidence": "HIGH",
+      "sourceLocations": ["old src/App.tsx:157-159,214-216,307-311", "src/simulator/ForceModel.ts:19-113"]
+    },
+    "MoveClassifier": {
+      "implemented": true,
+      "runtimeCalled": true,
+      "runtimeCalledBeforeMove": false,
+      "runtimeCalledAfterMove": true,
+      "actuallyInfluencedMove": false,
+      "historicalTiming": "AFTER_MOVE",
+      "historicalCausalStatus": "POST_DECISION_ANALYSIS",
+      "candidateSelection": "CAN_SCORE_ONLY",
+      "primaryFeasibility": "NOT_FEASIBLE",
+      "evidenceConfidence": "HIGH",
+      "sourceLocations": ["old src/App.tsx:290-305", "src/simulator/MoveClassifier.ts:18-79"]
+    },
+    "ContradictionDetector": {
+      "implemented": true,
+      "runtimeCalled": true,
+      "runtimeCalledBeforeMove": false,
+      "runtimeCalledAfterMove": true,
+      "actuallyInfluencedMove": false,
+      "historicalTiming": "AFTER_MOVE",
+      "historicalCausalStatus": "POST_DECISION_ANALYSIS",
+      "candidateSelection": "CANNOT_SELECT",
+      "primaryFeasibility": "NOT_FEASIBLE",
+      "evidenceConfidence": "HIGH",
+      "sourceLocations": ["src/simulator/paradox/ContradictionDetector.ts:7-23", "src/simulator/paradox/ParadoxEngine.ts:36-43"]
+    },
+    "MapRevisionEngine": {
+      "implemented": true,
+      "runtimeCalled": true,
+      "runtimeCalledBeforeMove": false,
+      "runtimeCalledAfterMove": true,
+      "actuallyInfluencedMove": false,
+      "historicalTiming": "AFTER_MOVE and later validation",
+      "historicalCausalStatus": "STATE_UPDATE_ONLY",
+      "candidateSelection": "CANNOT_SELECT",
+      "primaryFeasibility": "NOT_FEASIBLE",
+      "evidenceConfidence": "HIGH",
+      "sourceLocations": ["src/simulator/paradox/MapRevisionEngine.ts:5-22", "src/simulator/paradox/ParadoxEngine.ts:40,46-52"]
+    },
+    "Oracle": {
+      "implemented": true,
+      "runtimeCalled": true,
+      "runtimeCalledBeforeMove": false,
+      "runtimeCalledAfterMove": true,
+      "actuallyInfluencedMove": false,
+      "historicalTiming": "AFTER_MOVE",
+      "historicalCausalStatus": "POST_DECISION_ANALYSIS",
+      "candidateSelection": "CANNOT_SELECT",
+      "primaryFeasibility": "NOT_FEASIBLE",
+      "evidenceConfidence": "HIGH",
+      "sourceLocations": ["current src/src/App.tsx:497-508", "old src/hooks/useOracle.ts:21-54", "src/simulator/OracleService.ts:29-87"]
+    }
+  },
+  "globalConclusion": "No audited historical module is causally shown to influence immediate bot move selection. PredictionMap is the only partial pre-decision support mechanism with candidate-level output."
+}
