@@ -1,0 +1,1813 @@
+{
+  "implementation": "PM-HYBRID-001",
+  "condition": "PM-E0",
+  "protocol": "two independent process executions, fresh PredictionMap instance per position per run, identical explicit empty state, fixed now=0",
+  "positions": 75,
+  "agreements": 75,
+  "mismatches": 0,
+  "criterion": "75/75 agreement on PredictionMap outputs, probability vectors, ranking order, selected candidate, selected rank",
+  "result": "PASS",
+  "perPosition": [
+    {
+      "positionId": "defensive-02",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "defensive-08",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "defensive-11",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "dynamic-01",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "dynamic-02",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "dynamic-03",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "dynamic-04",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "dynamic-05",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "dynamic-06",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "dynamic-07",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "dynamic-08",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "dynamic-09",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "dynamic-10",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "endgame-01",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "endgame-02",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "endgame-04",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "endgame-05",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "endgame-06",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "endgame-07",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "endgame-09",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "endgame-10",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "endgame-11",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "endgame-12",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "endgame-14",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "endgame-15",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "positional-trap-01",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "positional-trap-02",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "positional-trap-03",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "positional-trap-04",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "positional-trap-05",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "positional-trap-06",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "positional-trap-07",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "positional-trap-08",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "positional-trap-09",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "positional-trap-10",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "strategic-01",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "strategic-02",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "strategic-03",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "strategic-04",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "strategic-05",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "strategic-06",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "strategic-07",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "strategic-08",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "strategic-09",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "strategic-10",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "strategic-11",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "strategic-12",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "strategic-13",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "strategic-14",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "strategic-15",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "strategic-16",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "strategic-17",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "strategic-18",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "strategic-19",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "strategic-20",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "tactical-01",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "tactical-02",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "tactical-03",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "tactical-04",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "tactical-05",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "tactical-06",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "tactical-07",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "tactical-08",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "tactical-09",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "tactical-10",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "tactical-11",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "tactical-12",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "tactical-13",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "tactical-14",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "tactical-15",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "tactical-16",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "tactical-17",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "tactical-18",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "tactical-19",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    },
+    {
+      "positionId": "tactical-20",
+      "agreement": true,
+      "fieldsCompared": [
+        "probabilityVector",
+        "rankingOrder",
+        "selectedUci",
+        "selectedStockfishRank",
+        "confidence",
+        "inputHash",
+        "outputHash",
+        "stateHash"
+      ],
+      "fieldAgreement": {
+        "probabilityVector": true,
+        "rankingOrder": true,
+        "selectedUci": true,
+        "selectedStockfishRank": true,
+        "confidence": true,
+        "inputHash": true,
+        "outputHash": true,
+        "stateHash": true
+      }
+    }
+  ],
+  "notes": "wall-clock timing excluded by design (fixed now=0); forensicTrace telemetry is write-only and not compared"
+}
