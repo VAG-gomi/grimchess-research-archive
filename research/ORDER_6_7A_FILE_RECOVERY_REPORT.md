@@ -26,7 +26,8 @@ The local original workspace contained exact copies of all 97 missing entries.
 - Recovered from other preserved copies: **0**
 - Remaining missing/unavailable: **0**
 - Recovery branch: `archive-correction/order-6.7a-file-recovery`
-- Recovery commit: recorded in the follow-up metadata commit after the required recovery commit.
+- Recovery commit: `14be8e8bc31d59143b9050cfc27b48cc289df6c6`
+- Follow-up metadata commit: records this report and publication verification.
 
 Every recovered file was copied byte-for-byte and checked against the expected SHA-256 from the unchanged original completion manifest.
 
