@@ -1,6 +1,6 @@
 # Research Archive Completion Report
 
-**Status:** LOCAL MATERIALISATION COMPLETE; GITHUB INITIAL PUBLICATION COMPLETE; FINAL COMPLETION TAG PENDING
+**Status:** COMPLETE — LOCAL MATERIALISATION AND GITHUB PUBLICATION VERIFIED
 
 ## Freeze
 
@@ -10,6 +10,7 @@
 - Order 7 status: **NOT EXECUTED**
 - Prior freeze commit preserved: `34b4b7cc7b6e004b277433265426abdc716fde75`
 - Materialisation commit: `99c1a185f9db44a0aca0ad56e2bd6eb7f9275824`
+- Completion commit/tag target: `3328f0cd6fec8405ac4f9d16e2611df343e6ad7a`
 
 ## Preserved source
 
@@ -35,6 +36,6 @@ The archive contains a source-of-truth hierarchy, proof map, reproduce-from-zero
 - Repository: https://github.com/VAG-gomi/grimchess-research-archive
 - Branch: `research-freeze/order-6`
 - Freeze tag: `grimchess-research-freeze-order-6`
-- Completion tag: `grimchess-research-archive-order-6-complete` (created after the final metadata commit)
+- Completion tag: `grimchess-research-archive-order-6-complete` (verified at the completion commit)
 
 The final remote commit and independent verification are recorded in `RESEARCH_FREEZE_GITHUB_RECORD.md`.
