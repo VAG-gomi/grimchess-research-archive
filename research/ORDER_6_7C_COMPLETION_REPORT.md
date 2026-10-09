@@ -9,7 +9,7 @@
 | Branch | Remote commit (full SHA-1) | Contents |
 |---|---|---|
 | `archive-correction/cold-start-independent-audit-original` | `1d267e40192994c4ab2a1b251e95bb52e6c8530f` | Exact local independent 6.7B verification records (6 files, 366 insertions), published unmodified. Parent: `71bc52263972bb243724457044256b4d89156e5d` (6.7A recovery head). |
-| `archive-correction/cold-start-audit-consolidated` | `f5036568dd712c794fd570c4f43742daa19043ca` | Base `17654eddc65dc36ee42e4162712d4b63390a077e` (older session's 6.7B head) + `research/INDEPENDENT_AUDITS/cold-start-order-6.7b/` (16 byte-for-byte copies + 4 consolidation files) + this report. |
+| `archive-correction/cold-start-audit-consolidated` | `59d85e582605091bef3c67ddcc61d91987b8861b` | Base `17654eddc65dc36ee42e4162712d4b63390a077e` (older session's 6.7B head) + `research/INDEPENDENT_AUDITS/cold-start-order-6.7b/` (16 byte-for-byte copies + 4 consolidation files) + this report. (Interim commit `f5036568dd712c794fd570c4f43742daa19043ca` superseded by this hash-correction commit; history is append-only, no rewrite.) |
 
 Pre-existing remote branches left untouched:
 
