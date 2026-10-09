@@ -1,0 +1,827 @@
+[
+  {
+    "positionId": "defensive-02",
+    "fen": "8/8/5k2/8/8/8/4pK2/8 w - - 3 3",
+    "variantId": "B1-ABL-CAPTURE-001",
+    "ablationMove": "f2e3",
+    "B0Move": "f2e1",
+    "B1Move": "f2e2",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 0
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 0
+    },
+    "B1SelectionRank": 2,
+    "ablationSelectionRank": 3,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "dynamic-01",
+    "fen": "rnbk1bnr/ppp2ppp/4p3/3p2P1/P3B3/1P2P3/2PPqP1P/RNB1QRK1 w - - 3 15",
+    "variantId": "B1-ABL-CAPTURE-001",
+    "ablationMove": "e4g2",
+    "B0Move": "e1e2",
+    "B1Move": "e1e2",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 336
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 336
+    },
+    "B1SelectionRank": 1,
+    "ablationSelectionRank": 2,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "dynamic-04",
+    "fen": "rn2k2r/pp2p1bp/2p2p2/5bP1/N1B2n1R/4P3/PP3QP1/R1B1K1N1 b Q - 3 16",
+    "variantId": "B1-ABL-CHECK-001",
+    "ablationMove": "f6g5",
+    "B0Move": "f6g5",
+    "B1Move": "f4d3",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -660
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -701
+    },
+    "B1SelectionRank": 2,
+    "ablationSelectionRank": 1,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "dynamic-04",
+    "fen": "rn2k2r/pp2p1bp/2p2p2/5bP1/N1B2n1R/4P3/PP3QP1/R1B1K1N1 b Q - 3 16",
+    "variantId": "B1-ABL-CENTRAL-001",
+    "ablationMove": "f6g5",
+    "B0Move": "f6g5",
+    "B1Move": "f4d3",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -660
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -701
+    },
+    "B1SelectionRank": 2,
+    "ablationSelectionRank": 1,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "dynamic-04",
+    "fen": "rn2k2r/pp2p1bp/2p2p2/5bP1/N1B2n1R/4P3/PP3QP1/R1B1K1N1 b Q - 3 16",
+    "variantId": "B1-ABL-DEVELOPMENT-001",
+    "ablationMove": "f6g5",
+    "B0Move": "f6g5",
+    "B1Move": "f4d3",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -660
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -701
+    },
+    "B1SelectionRank": 2,
+    "ablationSelectionRank": 1,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "dynamic-05",
+    "fen": "r1bk1r2/ppbp1p2/2n1pnpp/2p4q/Q1P3PP/P4P2/1N1PP2R/R1B1KBN1 w Q - 6 17",
+    "variantId": "B1-ABL-CAPTURE-001",
+    "ablationMove": "b2d3",
+    "B0Move": "g4h5",
+    "B1Move": "g4h5",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 173
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 173
+    },
+    "B1SelectionRank": 1,
+    "ablationSelectionRank": 3,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "dynamic-06",
+    "fen": "r1bqk2r/ppp1nppN/2P5/2npp3/6P1/7B/PP1BPP1P/RN2bRK1 w - - 1 15",
+    "variantId": "B1-ABL-CAPTURE-001",
+    "ablationMove": "h7g5",
+    "B0Move": "h7g5",
+    "B1Move": "f1e1",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -889
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -784
+    },
+    "B1SelectionRank": 2,
+    "ablationSelectionRank": 1,
+    "order4Classification": "IMPROVING_ALIGNMENT"
+  },
+  {
+    "positionId": "dynamic-07",
+    "fen": "r1bk2r1/npp1bp2/3qp1p1/p2p2p1/3Pn1P1/N4K2/PPP2PBP/RQ4NR b - - 5 15",
+    "variantId": "B1-ABL-CHECK-001",
+    "ablationMove": "a7c6",
+    "B0Move": "d6f4",
+    "B1Move": "d6f4",
+    "B0ReferenceScore": {
+      "scoreType": "MATE",
+      "scoreValue": 3,
+      "mateDistance": 3
+    },
+    "B1ReferenceScore": {
+      "scoreType": "MATE",
+      "scoreValue": 3,
+      "mateDistance": 3
+    },
+    "B1SelectionRank": 1,
+    "ablationSelectionRank": 2,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "dynamic-08",
+    "fen": "rn2kbnr/p5pp/1pp1pp2/1B6/Pq5P/4Q1P1/1PPBbP2/R3K1NR w KQkq - 1 16",
+    "variantId": "B1-ABL-CHECK-001",
+    "ablationMove": "d2b4",
+    "B0Move": "d2b4",
+    "B1Move": "b5c6",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 536
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 232
+    },
+    "B1SelectionRank": 2,
+    "ablationSelectionRank": 1,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "dynamic-10",
+    "fen": "B1bq1knr/3p1p2/5r2/p1p1p1bp/NnP1P2N/8/PP1P1P1P/R1BQK2R w - - 2 17",
+    "variantId": "B1-ABL-CHECK-001",
+    "ablationMove": "h4f3",
+    "B0Move": "h4f3",
+    "B1Move": "h4g6",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -453
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -346
+    },
+    "B1SelectionRank": 3,
+    "ablationSelectionRank": 1,
+    "order4Classification": "MAINTAINING_BOTH_MISALIGNED"
+  },
+  {
+    "positionId": "endgame-01",
+    "fen": "8/8/3k4/8/4R3/8/3K4/8 w - - 2 2",
+    "variantId": "B1-ABL-CHECK-001",
+    "ablationMove": "e4e3",
+    "B0Move": "e4e3",
+    "B1Move": "e4d4",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 2953
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 2857
+    },
+    "B1SelectionRank": 3,
+    "ablationSelectionRank": 1,
+    "order4Classification": "MAINTAINING_BOTH_MISALIGNED"
+  },
+  {
+    "positionId": "endgame-09",
+    "fen": "8/7k/2n5/8/8/8/4N1K1/8 b - - 3 2",
+    "variantId": "B1-ABL-CENTRAL-001",
+    "ablationMove": "c6b4",
+    "B0Move": "c6b4",
+    "B1Move": "c6d4",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 0
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 0
+    },
+    "B1SelectionRank": 2,
+    "ablationSelectionRank": 1,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "endgame-10",
+    "fen": "7k/8/8/8/8/8/2R5/6K1 w - - 4 3",
+    "variantId": "B1-ABL-CHECK-001",
+    "ablationMove": "c2g2",
+    "B0Move": "c2g2",
+    "B1Move": "c2h2",
+    "B0ReferenceScore": {
+      "scoreType": "MATE",
+      "scoreValue": 9,
+      "mateDistance": 9
+    },
+    "B1ReferenceScore": {
+      "scoreType": "MATE",
+      "scoreValue": 25,
+      "mateDistance": 25
+    },
+    "B1SelectionRank": 3,
+    "ablationSelectionRank": 1,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "endgame-15",
+    "fen": "8/7k/8/8/8/8/4R3/6K1 w - - 2 2",
+    "variantId": "B1-ABL-CHECK-001",
+    "ablationMove": "g1f2",
+    "B0Move": "g1f2",
+    "B1Move": "e2e7",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 3000
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 2883
+    },
+    "B1SelectionRank": 2,
+    "ablationSelectionRank": 1,
+    "order4Classification": "MAINTAINING_BOTH_MISALIGNED"
+  },
+  {
+    "positionId": "positional-trap-01",
+    "fen": "2bq1b1r/1ppp1ppp/r1n2kN1/pB1n4/4PP2/3P4/PPP3PP/RNBQ1RK1 w - - 5 11",
+    "variantId": "B1-ABL-CAPTURE-001",
+    "ablationMove": "e4e5",
+    "B0Move": "e4e5",
+    "B1Move": "g6h8",
+    "B0ReferenceScore": {
+      "scoreType": "MATE",
+      "scoreValue": 4,
+      "mateDistance": 4
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 770
+    },
+    "B1SelectionRank": 2,
+    "ablationSelectionRank": 1,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "positional-trap-02",
+    "fen": "rnb1kb1r/pp2qppp/4p2n/1N1p4/2B1P3/7P/PPPQ1P2/RNB1K2R b KQkq - 0 11",
+    "variantId": "B1-ABL-CAPTURE-001",
+    "ablationMove": "b8c6",
+    "B0Move": "d5c4",
+    "B1Move": "d5c4",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 244
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 244
+    },
+    "B1SelectionRank": 1,
+    "ablationSelectionRank": 3,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "positional-trap-05",
+    "fen": "rq3rk1/ppN2pp1/n4n2/2bp3p/2P1B1b1/Q5P1/PP1PPPKP/1RB3NR w - - 2 13",
+    "variantId": "B1-ABL-CAPTURE-001",
+    "ablationMove": "e4h7",
+    "B0Move": "c7a6",
+    "B1Move": "c7a6",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 34
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 34
+    },
+    "B1SelectionRank": 1,
+    "ablationSelectionRank": 2,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "positional-trap-06",
+    "fen": "r1b1kbnr/1p3ppp/p1pp4/q3p3/BP1NP1P1/Pn6/1BPP1P1P/RN1QK1R1 w Qkq - 3 11",
+    "variantId": "B1-ABL-CHECK-001",
+    "ablationMove": "b4a5",
+    "B0Move": "b4a5",
+    "B1Move": "a4c6",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 464
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 257
+    },
+    "B1SelectionRank": 3,
+    "ablationSelectionRank": 1,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "positional-trap-07",
+    "fen": "r1b2b1r/pp1qkp1p/3ppn2/n3P1p1/3N4/1PPB4/P1Q2PPP/RNB1K1R1 b Q - 6 11",
+    "variantId": "B1-ABL-CAPTURE-001",
+    "ablationMove": "f6d5",
+    "B0Move": "d6e5",
+    "B1Move": "d6e5",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 13
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 13
+    },
+    "B1SelectionRank": 1,
+    "ablationSelectionRank": 2,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "positional-trap-09",
+    "fen": "rnbqkr2/ppp2pp1/4pB2/7p/1b1P2QP/2N1P2N/PPp1BPP1/R3K2R b KQq - 1 12",
+    "variantId": "B1-ABL-CHECK-001",
+    "ablationMove": "h5g4",
+    "B0Move": "h5g4",
+    "B1Move": "b4c3",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 13
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -61
+    },
+    "B1SelectionRank": 2,
+    "ablationSelectionRank": 1,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "strategic-01",
+    "fen": "2bq3r/1ppp1ppp/r1nb1kN1/pB1n4/4PP2/3P4/PPP1Q1PP/RNB2RK1 w - - 9 13",
+    "variantId": "B1-ABL-CAPTURE-001",
+    "ablationMove": "e4e5",
+    "B0Move": "e4e5",
+    "B1Move": "g6h8",
+    "B0ReferenceScore": {
+      "scoreType": "MATE",
+      "scoreValue": 4,
+      "mateDistance": 4
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 778
+    },
+    "B1SelectionRank": 2,
+    "ablationSelectionRank": 1,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "strategic-02",
+    "fen": "rnb2b1r/pp1qkppp/4p2n/1N1p4/2B1P3/7P/PPPQ1P2/RNB1K2R b KQ - 4 13",
+    "variantId": "B1-ABL-CAPTURE-001",
+    "ablationMove": "h6f5",
+    "B0Move": "d5c4",
+    "B1Move": "d5c4",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 204
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 204
+    },
+    "B1SelectionRank": 1,
+    "ablationSelectionRank": 3,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "strategic-03",
+    "fen": "rnb2rk1/3p1pp1/pppbpq2/4nB1p/2PP1P2/Q1N1P3/1P4PP/R1BK2NR w - - 0 14",
+    "variantId": "B1-ABL-CAPTURE-001",
+    "ablationMove": "f5h7",
+    "B0Move": "a3d6",
+    "B1Move": "a3d6",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 216
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 216
+    },
+    "B1SelectionRank": 1,
+    "ablationSelectionRank": 3,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "strategic-07",
+    "fen": "r1bqk1r1/npp1bp2/4p1p1/p2p2p1/2NPn1P1/5K2/PPP2PBP/R2Q2NR b q - 1 13",
+    "variantId": "B1-ABL-CAPTURE-001",
+    "ablationMove": "a7b5",
+    "B0Move": "d5c4",
+    "B1Move": "d5c4",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 648
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 648
+    },
+    "B1SelectionRank": 1,
+    "ablationSelectionRank": 2,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "strategic-10",
+    "fen": "B1bqk1nr/3p1p2/5rp1/p1p1p1bp/NnP1P1PN/8/PP1P1P1P/R1BQ1K1R w k - 1 15",
+    "variantId": "B1-ABL-CAPTURE-001",
+    "ablationMove": "h4f3",
+    "B0Move": "h4f3",
+    "B1Move": "h4g6",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -231
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -350
+    },
+    "B1SelectionRank": 3,
+    "ablationSelectionRank": 1,
+    "order4Classification": "MAINTAINING_BOTH_MISALIGNED"
+  },
+  {
+    "positionId": "strategic-11",
+    "fen": "1rbqk2r/1ppp4/p1n2p1p/2bBp1p1/4P2N/5Q1P/PPPP1PPR/RNB1K3 w Qk - 0 13",
+    "variantId": "B1-ABL-CHECK-001",
+    "ablationMove": "h4f5",
+    "B0Move": "f3h5",
+    "B1Move": "f3h5",
+    "B0ReferenceScore": {
+      "scoreType": "MATE",
+      "scoreValue": 3,
+      "mateDistance": 3
+    },
+    "B1ReferenceScore": {
+      "scoreType": "MATE",
+      "scoreValue": 3,
+      "mateDistance": 3
+    },
+    "B1SelectionRank": 1,
+    "ablationSelectionRank": 2,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "strategic-12",
+    "fen": "rnbk1b1r/pp3ppp/q2pp3/5B2/3NPB2/PPN5/2PQ1PPP/R3K1R1 b Q - 0 13",
+    "variantId": "B1-ABL-CAPTURE-001",
+    "ablationMove": "c8d7",
+    "B0Move": "e6f5",
+    "B1Move": "e6f5",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -318
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -318
+    },
+    "B1SelectionRank": 1,
+    "ablationSelectionRank": 2,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "strategic-13",
+    "fen": "r1bq1r1k/pp3ppp/n1pbpn2/3p4/1BPP3P/1P2P1N1/N3BPP1/R2QK2R w KQ - 4 14",
+    "variantId": "B1-ABL-CAPTURE-001",
+    "ablationMove": "b4d2",
+    "B0Move": "b4d6",
+    "B1Move": "b4d6",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -13
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -13
+    },
+    "B1SelectionRank": 1,
+    "ablationSelectionRank": 2,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "strategic-17",
+    "fen": "r1b2k1r/Q1p1qp1p/2nbp1p1/1Bnp4/1P1P1B2/2N4N/P1P2PPP/R3K2R b KQ - 0 13",
+    "variantId": "B1-ABL-CHECK-001",
+    "ablationMove": "a8a7",
+    "B0Move": "c5d3",
+    "B1Move": "c5d3",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 460
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 460
+    },
+    "B1SelectionRank": 1,
+    "ablationSelectionRank": 2,
+    "order4Classification": "MAINTAINING_BOTH_MISALIGNED"
+  },
+  {
+    "positionId": "strategic-17",
+    "fen": "r1b2k1r/Q1p1qp1p/2nbp1p1/1Bnp4/1P1P1B2/2N4N/P1P2PPP/R3K2R b KQ - 0 13",
+    "variantId": "B1-ABL-CENTRAL-001",
+    "ablationMove": "a8a7",
+    "B0Move": "c5d3",
+    "B1Move": "c5d3",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 460
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 460
+    },
+    "B1SelectionRank": 1,
+    "ablationSelectionRank": 2,
+    "order4Classification": "MAINTAINING_BOTH_MISALIGNED"
+  },
+  {
+    "positionId": "tactical-01",
+    "fen": "r1b1kbnr/1p1ppppp/nq6/pBp5/5P2/4P2N/PPPP2PP/RNBQK2R w KQkq - 2 5",
+    "variantId": "B1-ABL-DEVELOPMENT-001",
+    "ablationMove": "c2c4",
+    "B0Move": "c2c4",
+    "B1Move": "b1c3",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 46
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 27
+    },
+    "B1SelectionRank": 2,
+    "ablationSelectionRank": 1,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "tactical-03",
+    "fen": "rnb1k1nr/ppp2pbp/3qp1p1/3p4/2P3P1/8/PP1PPP1P/RNBQKBNR w KQkq - 4 6",
+    "variantId": "B1-ABL-CAPTURE-001",
+    "ablationMove": "d2d4",
+    "B0Move": "d2d4",
+    "B1Move": "c4d5",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -82
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -113
+    },
+    "B1SelectionRank": 3,
+    "ablationSelectionRank": 1,
+    "order4Classification": "MAINTAINING_BOTH_MISALIGNED"
+  },
+  {
+    "positionId": "tactical-04",
+    "fen": "r1bqkb1r/3ppppp/n2p3n/pp6/8/2P2P2/PP1PP1PP/1RBQKBNR b Kkq - 1 6",
+    "variantId": "B1-ABL-DEVELOPMENT-001",
+    "ablationMove": "e7e6",
+    "B0Move": "e7e6",
+    "B1Move": "a6c7",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 218
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 217
+    },
+    "B1SelectionRank": 3,
+    "ablationSelectionRank": 1,
+    "order4Classification": "MAINTAINING_BOTH_MISALIGNED"
+  },
+  {
+    "positionId": "tactical-05",
+    "fen": "rnb1kb1r/1ppp1ppp/8/p3p1qn/1PP4P/8/P1QPPPP1/RNB1KBNR w KQkq - 0 7",
+    "variantId": "B1-ABL-CAPTURE-001",
+    "ablationMove": "e2e3",
+    "B0Move": "h4g5",
+    "B1Move": "h4g5",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 775
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 775
+    },
+    "B1SelectionRank": 1,
+    "ablationSelectionRank": 3,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "tactical-06",
+    "fen": "2bqkbnr/1ppppppp/r1n5/p5B1/4P3/2PP4/PP3PPP/RN1QKBNR w KQk - 3 5",
+    "variantId": "B1-ABL-CENTRAL-001",
+    "ablationMove": "b1d2",
+    "B0Move": "d3d4",
+    "B1Move": "d3d4",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 95
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 95
+    },
+    "B1SelectionRank": 1,
+    "ablationSelectionRank": 2,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "tactical-08",
+    "fen": "rnbqkbn1/p1ppp1p1/1p3p2/3N2r1/6P1/4P3/PPPP1P1P/R1B1KBNR w KQq - 1 6",
+    "variantId": "B1-ABL-CENTRAL-001",
+    "ablationMove": "f1g2",
+    "B0Move": "f1g2",
+    "B1Move": "e3e4",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -679
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -694
+    },
+    "B1SelectionRank": 3,
+    "ablationSelectionRank": 1,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "tactical-09",
+    "fen": "rnbqk1nr/1p2pp1p/p2p3b/2p3p1/5N2/NP6/P1PPPPPP/1RBQKBR1 b kq - 1 6",
+    "variantId": "B1-ABL-CAPTURE-001",
+    "ablationMove": "g8f6",
+    "B0Move": "g5f4",
+    "B1Move": "g5f4",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 256
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 256
+    },
+    "B1SelectionRank": 1,
+    "ablationSelectionRank": 2,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "tactical-10",
+    "fen": "rnbqkbnr/1p4pp/p1p2p2/2P1p3/QP1p4/5P2/P2PP1PP/RNB1KBNR w KQkq - 0 7",
+    "variantId": "B1-ABL-CENTRAL-001",
+    "ablationMove": "b1a3",
+    "B0Move": "b1a3",
+    "B1Move": "e2e3",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -49
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -76
+    },
+    "B1SelectionRank": 2,
+    "ablationSelectionRank": 1,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "tactical-13",
+    "fen": "rnbqkbnr/p1p1pp1p/1p6/1P1p2p1/P4PP1/8/2PPP2P/RNBQKBNR w KQkq - 0 6",
+    "variantId": "B1-ABL-CAPTURE-001",
+    "ablationMove": "c1b2",
+    "B0Move": "c1b2",
+    "B1Move": "f4g5",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 40
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -20
+    },
+    "B1SelectionRank": 3,
+    "ablationSelectionRank": 1,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "tactical-15",
+    "fen": "r1bqkbnr/2pp1ppp/ppn1p3/2P5/8/N4P2/PP1PP1PP/R1BQKBNR w KQkq - 0 7",
+    "variantId": "B1-ABL-CAPTURE-001",
+    "ablationMove": "e2e3",
+    "B0Move": "c5b6",
+    "B1Move": "c5b6",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -57
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -57
+    },
+    "B1SelectionRank": 1,
+    "ablationSelectionRank": 2,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "tactical-16",
+    "fen": "rnbqkbnr/2pp2pp/1p3p2/p3p3/5PP1/8/PPPPP2P/RNBQKBNR w KQkq - 0 5",
+    "variantId": "B1-ABL-CENTRAL-001",
+    "ablationMove": "f1g2",
+    "B0Move": "f1g2",
+    "B1Move": "e2e4",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -47
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -69
+    },
+    "B1SelectionRank": 3,
+    "ablationSelectionRank": 1,
+    "order4Classification": "MAINTAINING_BOTH_MISALIGNED"
+  },
+  {
+    "positionId": "tactical-17",
+    "fen": "r1bqkbnr/1ppppppp/n7/8/2PP2P1/p7/PP1QPP1P/RNB1KBNR b KQkq - 0 5",
+    "variantId": "B1-ABL-CAPTURE-001",
+    "ablationMove": "g8f6",
+    "B0Move": "d7d5",
+    "B1Move": "a3b2",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -13
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": -8
+    },
+    "B1SelectionRank": 3,
+    "ablationSelectionRank": 2,
+    "order4Classification": "IMPROVING_ALIGNMENT"
+  },
+  {
+    "positionId": "tactical-20",
+    "fen": "rnb1kbnr/pp1pp1p1/8/q1p2p2/P5Pp/2P2P1B/1P1PP2P/RNBQK1NR w KQkq - 0 7",
+    "variantId": "B1-ABL-CAPTURE-001",
+    "ablationMove": "d2d3",
+    "B0Move": "d1c2",
+    "B1Move": "g4f5",
+    "B0ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 59
+    },
+    "B1ReferenceScore": {
+      "scoreType": "CP",
+      "scoreValue": 82
+    },
+    "B1SelectionRank": 2,
+    "ablationSelectionRank": 3,
+    "order4Classification": "IMPROVING_ALIGNMENT"
+  }
+]

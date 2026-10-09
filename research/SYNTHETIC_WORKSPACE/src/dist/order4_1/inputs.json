@@ -1,0 +1,602 @@
+[
+  {
+    "positionId": "defensive-02",
+    "fen": "8/8/5k2/8/8/8/4pK2/8 w - - 3 3",
+    "B0Move": "f2e1",
+    "B1Move": "f2e2",
+    "changed": true,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "defensive-08",
+    "fen": "8/3k4/8/8/8/8/4pK2/8 b - - 2 2",
+    "B0Move": "e2e1q",
+    "B1Move": "e2e1q",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "defensive-11",
+    "fen": "8/8/4k3/8/8/6K1/4p3/8 w - - 5 4",
+    "B0Move": "g3f2",
+    "B1Move": "g3f2",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "dynamic-01",
+    "fen": "rnbk1bnr/ppp2ppp/4p3/3p2P1/P3B3/1P2P3/2PPqP1P/RNB1QRK1 w - - 3 15",
+    "B0Move": "e1e2",
+    "B1Move": "e1e2",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "dynamic-02",
+    "fen": "rnb2b1r/pp1k2pp/1n2p3/1Npp1pq1/1PPP2P1/5P2/P3Q2P/1RB1KBNR b K - 3 15",
+    "B0Move": "g5h4",
+    "B1Move": "g5h4",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "dynamic-03",
+    "fen": "1n2kbnr/r2bpppp/1ppq4/p5B1/P2P4/4RQP1/1PPK1P1P/2N2BNR w k - 1 16",
+    "B0Move": "c1b3",
+    "B1Move": "c1b3",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_MISALIGNED"
+  },
+  {
+    "positionId": "dynamic-04",
+    "fen": "rn2k2r/pp2p1bp/2p2p2/5bP1/N1B2n1R/4P3/PP3QP1/R1B1K1N1 b Q - 3 16",
+    "B0Move": "f6g5",
+    "B1Move": "f4d3",
+    "changed": true,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "dynamic-05",
+    "fen": "r1bk1r2/ppbp1p2/2n1pnpp/2p4q/Q1P3PP/P4P2/1N1PP2R/R1B1KBN1 w Q - 6 17",
+    "B0Move": "g4h5",
+    "B1Move": "g4h5",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "dynamic-06",
+    "fen": "r1bqk2r/ppp1nppN/2P5/2npp3/6P1/7B/PP1BPP1P/RN2bRK1 w - - 1 15",
+    "B0Move": "h7g5",
+    "B1Move": "f1e1",
+    "changed": true,
+    "order4Classification": "IMPROVING_ALIGNMENT"
+  },
+  {
+    "positionId": "dynamic-07",
+    "fen": "r1bk2r1/npp1bp2/3qp1p1/p2p2p1/3Pn1P1/N4K2/PPP2PBP/RQ4NR b - - 5 15",
+    "B0Move": "d6f4",
+    "B1Move": "d6f4",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "dynamic-08",
+    "fen": "rn2kbnr/p5pp/1pp1pp2/1B6/Pq5P/4Q1P1/1PPBbP2/R3K1NR w KQkq - 1 16",
+    "B0Move": "d2b4",
+    "B1Move": "b5c6",
+    "changed": true,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "dynamic-09",
+    "fen": "1r3br1/pp1kpp1p/4b1pB/3n3n/3p2P1/2P2N1B/PN2PP1P/1R2K2R b K - 5 16",
+    "B0Move": "f8h6",
+    "B1Move": "f8h6",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "dynamic-10",
+    "fen": "B1bq1knr/3p1p2/5r2/p1p1p1bp/NnP1P2N/8/PP1P1P1P/R1BQK2R w - - 2 17",
+    "B0Move": "h4f3",
+    "B1Move": "h4g6",
+    "changed": true,
+    "order4Classification": "MAINTAINING_BOTH_MISALIGNED"
+  },
+  {
+    "positionId": "endgame-01",
+    "fen": "8/8/3k4/8/4R3/8/3K4/8 w - - 2 2",
+    "B0Move": "e4e3",
+    "B1Move": "e4d4",
+    "changed": true,
+    "order4Classification": "MAINTAINING_BOTH_MISALIGNED"
+  },
+  {
+    "positionId": "endgame-02",
+    "fen": "8/8/2k5/8/8/3K4/4P3/8 b - - 3 2",
+    "B0Move": "c6d5",
+    "B1Move": "c6d5",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "endgame-04",
+    "fen": "6k1/8/8/n7/1N6/8/8/6K1 b - - 5 3",
+    "B0Move": "a5b3",
+    "B1Move": "a5b3",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "endgame-05",
+    "fen": "8/6k1/8/8/8/8/8/2R3K1 w - - 6 4",
+    "B0Move": "c1c3",
+    "B1Move": "c1c3",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_MISALIGNED"
+  },
+  {
+    "positionId": "endgame-06",
+    "fen": "8/1k6/8/8/8/8/4K3/5R2 b - - 7 4",
+    "B0Move": "b7c8",
+    "B1Move": "b7c8",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_MISALIGNED"
+  },
+  {
+    "positionId": "endgame-07",
+    "fen": "8/4k3/8/8/4P3/8/5K2/8 w - - 7 5",
+    "B0Move": "e4e5",
+    "B1Move": "e4e5",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "endgame-09",
+    "fen": "8/7k/2n5/8/8/8/4N1K1/8 b - - 3 2",
+    "B0Move": "c6b4",
+    "B1Move": "c6d4",
+    "changed": true,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "endgame-10",
+    "fen": "7k/8/8/8/8/8/2R5/6K1 w - - 4 3",
+    "B0Move": "c2g2",
+    "B1Move": "c2h2",
+    "changed": true,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "endgame-11",
+    "fen": "8/8/2k5/8/8/4R3/8/2K5 b - - 5 3",
+    "B0Move": "c6d7",
+    "B1Move": "c6d7",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "endgame-12",
+    "fen": "8/8/2k5/8/4P3/8/4K3/8 w - - 1 4",
+    "B0Move": "e4e5",
+    "B1Move": "e4e5",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "endgame-14",
+    "fen": "5k2/8/8/8/8/6K1/N1n5/8 w - - 8 5",
+    "B0Move": "a2c1",
+    "B1Move": "a2c1",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "endgame-15",
+    "fen": "8/7k/8/8/8/8/4R3/6K1 w - - 2 2",
+    "B0Move": "g1f2",
+    "B1Move": "e2e7",
+    "changed": true,
+    "order4Classification": "MAINTAINING_BOTH_MISALIGNED"
+  },
+  {
+    "positionId": "positional-trap-01",
+    "fen": "2bq1b1r/1ppp1ppp/r1n2kN1/pB1n4/4PP2/3P4/PPP3PP/RNBQ1RK1 w - - 5 11",
+    "B0Move": "e4e5",
+    "B1Move": "g6h8",
+    "changed": true,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "positional-trap-02",
+    "fen": "rnb1kb1r/pp2qppp/4p2n/1N1p4/2B1P3/7P/PPPQ1P2/RNB1K2R b KQkq - 0 11",
+    "B0Move": "d5c4",
+    "B1Move": "d5c4",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "positional-trap-03",
+    "fen": "rnbq1rk1/1p1p1pp1/p1pbp3/4n2p/2PPBP2/1QN1P3/1P4PP/R1BK2NR w - - 0 12",
+    "B0Move": "f4e5",
+    "B1Move": "f4e5",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "positional-trap-04",
+    "fen": "rnb2k1r/pp3ppp/2pqpn2/1Nbp2B1/2PPP3/6P1/PP1N1P1P/R2QKBR1 b Q - 5 12",
+    "B0Move": "c6b5",
+    "B1Move": "c6b5",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "positional-trap-05",
+    "fen": "rq3rk1/ppN2pp1/n4n2/2bp3p/2P1B1b1/Q5P1/PP1PPPKP/1RB3NR w - - 2 13",
+    "B0Move": "c7a6",
+    "B1Move": "c7a6",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "positional-trap-06",
+    "fen": "r1b1kbnr/1p3ppp/p1pp4/q3p3/BP1NP1P1/Pn6/1BPP1P1P/RN1QK1R1 w Qkq - 3 11",
+    "B0Move": "b4a5",
+    "B1Move": "a4c6",
+    "changed": true,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "positional-trap-07",
+    "fen": "r1b2b1r/pp1qkp1p/3ppn2/n3P1p1/3N4/1PPB4/P1Q2PPP/RNB1K1R1 b Q - 6 11",
+    "B0Move": "d6e5",
+    "B1Move": "d6e5",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "positional-trap-08",
+    "fen": "rnb1qrk1/pppp1ppp/4p3/5Q1n/2PP4/b1N1P2B/PP2NP1P/R1B1K2R w K - 8 12",
+    "B0Move": "f5h5",
+    "B1Move": "f5h5",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "positional-trap-09",
+    "fen": "rnbqkr2/ppp2pp1/4pB2/7p/1b1P2QP/2N1P2N/PPp1BPP1/R3K2R b KQq - 1 12",
+    "B0Move": "h5g4",
+    "B1Move": "b4c3",
+    "changed": true,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "positional-trap-10",
+    "fen": "rnbq1r1k/2p2ppp/p4n2/1p1ppB2/2P1P2P/2b2NP1/PP1P1P2/R1BQK2R w KQ - 0 13",
+    "B0Move": "d2c3",
+    "B1Move": "d2c3",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "strategic-01",
+    "fen": "2bq3r/1ppp1ppp/r1nb1kN1/pB1n4/4PP2/3P4/PPP1Q1PP/RNB2RK1 w - - 9 13",
+    "B0Move": "e4e5",
+    "B1Move": "g6h8",
+    "changed": true,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "strategic-02",
+    "fen": "rnb2b1r/pp1qkppp/4p2n/1N1p4/2B1P3/7P/PPPQ1P2/RNB1K2R b KQ - 4 13",
+    "B0Move": "d5c4",
+    "B1Move": "d5c4",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "strategic-03",
+    "fen": "rnb2rk1/3p1pp1/pppbpq2/4nB1p/2PP1P2/Q1N1P3/1P4PP/R1BK2NR w - - 0 14",
+    "B0Move": "a3d6",
+    "B1Move": "a3d6",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "strategic-04",
+    "fen": "rn3k1r/pp1b1ppp/2pqp3/1Nbp2B1/2PPP1n1/6P1/PP1NBP1P/RQ2K1R1 b Q - 9 14",
+    "B0Move": "c6b5",
+    "B1Move": "c6b5",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "strategic-05",
+    "fen": "rq2Nrk1/pp3pp1/5n2/2bp3p/1nP1B3/6P1/PP1PbPKP/1RB3NR w - - 0 15",
+    "B0Move": "e8f6",
+    "B1Move": "e8f6",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "strategic-06",
+    "fen": "r1bqk1nr/pppn1ppp/2P5/3pp1N1/6P1/4B2B/PP2PP1P/RN2bRK1 w - - 2 13",
+    "B0Move": "c6d7",
+    "B1Move": "c6d7",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "strategic-07",
+    "fen": "r1bqk1r1/npp1bp2/4p1p1/p2p2p1/2NPn1P1/5K2/PPP2PBP/R2Q2NR b q - 1 13",
+    "B0Move": "d5c4",
+    "B1Move": "d5c4",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "strategic-08",
+    "fen": "rn2kbnr/p3p1pp/1pp1Qp2/1B6/3q3P/6P1/PPPBbP2/R3K1NR w KQkq - 1 14",
+    "B0Move": "b5c6",
+    "B1Move": "b5c6",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "strategic-09",
+    "fen": "1r2kbr1/pp2pp1p/4bnp1/3n4/3p1BP1/2P2N1B/PN2PP1P/R3K2R b KQ - 1 14",
+    "B0Move": "d5f4",
+    "B1Move": "d5f4",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "strategic-10",
+    "fen": "B1bqk1nr/3p1p2/5rp1/p1p1p1bp/NnP1P1PN/8/PP1P1P1P/R1BQ1K1R w k - 1 15",
+    "B0Move": "h4f3",
+    "B1Move": "h4g6",
+    "changed": true,
+    "order4Classification": "MAINTAINING_BOTH_MISALIGNED"
+  },
+  {
+    "positionId": "strategic-11",
+    "fen": "1rbqk2r/1ppp4/p1n2p1p/2bBp1p1/4P2N/5Q1P/PPPP1PPR/RNB1K3 w Qk - 0 13",
+    "B0Move": "f3h5",
+    "B1Move": "f3h5",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "strategic-12",
+    "fen": "rnbk1b1r/pp3ppp/q2pp3/5B2/3NPB2/PPN5/2PQ1PPP/R3K1R1 b Q - 0 13",
+    "B0Move": "e6f5",
+    "B1Move": "e6f5",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "strategic-13",
+    "fen": "r1bq1r1k/pp3ppp/n1pbpn2/3p4/1BPP3P/1P2P1N1/N3BPP1/R2QK2R w KQ - 4 14",
+    "B0Move": "b4d6",
+    "B1Move": "b4d6",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "strategic-14",
+    "fen": "rnbB1r1k/pp3ppp/2p1p3/2Np4/1qPP1n2/1P2P3/P2N1PPP/2RQKB1R b K - 1 14",
+    "B0Move": "f4g2",
+    "B1Move": "f4g2",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "strategic-15",
+    "fen": "r1b2r1k/pppp3p/2n2p2/4p1pn/1qP5/2PQP1PP/PPB2P2/1RB1K1NR w K - 5 15",
+    "B0Move": "d3h7",
+    "B1Move": "d3h7",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "strategic-16",
+    "fen": "r1bq1r2/pppk1ppp/2n1p3/6N1/4p1n1/3P2P1/PPPb1P1P/RNBQ1RKB w - - 8 13",
+    "B0Move": "c1d2",
+    "B1Move": "c1d2",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "strategic-17",
+    "fen": "r1b2k1r/Q1p1qp1p/2nbp1p1/1Bnp4/1P1P1B2/2N4N/P1P2PPP/R3K2R b KQ - 0 13",
+    "B0Move": "c5d3",
+    "B1Move": "c5d3",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_MISALIGNED"
+  },
+  {
+    "positionId": "strategic-18",
+    "fen": "4kb1r/rp1qppp1/Bn3n2/1QpP3p/8/2P2N1b/PP3PPP/R1B1K2R w KQk - 2 14",
+    "B0Move": "f3e5",
+    "B1Move": "b5d7",
+    "changed": true,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "strategic-19",
+    "fen": "rn2kbr1/pp3p1p/6p1/qbN5/3Pp3/3QP3/P2BNPPP/2R1KB1R b Kq - 0 14",
+    "B0Move": "e4d3",
+    "B1Move": "e4d3",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "strategic-20",
+    "fen": "r1bqn1kr/p2N1pbp/2p3p1/npp1p3/1PP5/3QP1P1/P2P1P1P/R1B1K1NR w KQ - 4 15",
+    "B0Move": "d7c5",
+    "B1Move": "d7c5",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "tactical-01",
+    "fen": "r1b1kbnr/1p1ppppp/nq6/pBp5/5P2/4P2N/PPPP2PP/RNBQK2R w KQkq - 2 5",
+    "B0Move": "c2c4",
+    "B1Move": "b1c3",
+    "changed": true,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "tactical-02",
+    "fen": "r1bqkbnr/ppppp2p/6p1/5p2/3nNP2/1P1P4/P1P1P1PP/R1BQKBNR b KQkq - 0 5",
+    "B0Move": "f5e4",
+    "B1Move": "f5e4",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "tactical-03",
+    "fen": "rnb1k1nr/ppp2pbp/3qp1p1/3p4/2P3P1/8/PP1PPP1P/RNBQKBNR w KQkq - 4 6",
+    "B0Move": "d2d4",
+    "B1Move": "c4d5",
+    "changed": true,
+    "order4Classification": "MAINTAINING_BOTH_MISALIGNED"
+  },
+  {
+    "positionId": "tactical-04",
+    "fen": "r1bqkb1r/3ppppp/n2p3n/pp6/8/2P2P2/PP1PP1PP/1RBQKBNR b Kkq - 1 6",
+    "B0Move": "e7e6",
+    "B1Move": "a6c7",
+    "changed": true,
+    "order4Classification": "MAINTAINING_BOTH_MISALIGNED"
+  },
+  {
+    "positionId": "tactical-05",
+    "fen": "rnb1kb1r/1ppp1ppp/8/p3p1qn/1PP4P/8/P1QPPPP1/RNB1KBNR w KQkq - 0 7",
+    "B0Move": "h4g5",
+    "B1Move": "h4g5",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "tactical-06",
+    "fen": "2bqkbnr/1ppppppp/r1n5/p5B1/4P3/2PP4/PP3PPP/RN1QKBNR w KQk - 3 5",
+    "B0Move": "d3d4",
+    "B1Move": "d3d4",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "tactical-07",
+    "fen": "rnbqkbn1/1pppp1pr/7p/p4p2/PP2N3/5P2/2PPP1PP/R1BQKBNR b KQq - 0 5",
+    "B0Move": "f5e4",
+    "B1Move": "f5e4",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "tactical-08",
+    "fen": "rnbqkbn1/p1ppp1p1/1p3p2/3N2r1/6P1/4P3/PPPP1P1P/R1B1KBNR w KQq - 1 6",
+    "B0Move": "f1g2",
+    "B1Move": "e3e4",
+    "changed": true,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "tactical-09",
+    "fen": "rnbqk1nr/1p2pp1p/p2p3b/2p3p1/5N2/NP6/P1PPPPPP/1RBQKBR1 b kq - 1 6",
+    "B0Move": "g5f4",
+    "B1Move": "g5f4",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "tactical-10",
+    "fen": "rnbqkbnr/1p4pp/p1p2p2/2P1p3/QP1p4/5P2/P2PP1PP/RNB1KBNR w KQkq - 0 7",
+    "B0Move": "b1a3",
+    "B1Move": "e2e3",
+    "changed": true,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "tactical-11",
+    "fen": "rnbqkb1r/1pp1ppp1/p6n/3p3p/P3P3/1PN5/2PP1PPP/R1BQKBNR w KQkq - 0 5",
+    "B0Move": "e4d5",
+    "B1Move": "e4d5",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "tactical-12",
+    "fen": "r1bqkbnr/ppp1pppp/8/3pn3/8/1P3PP1/P1PPPK1P/RNB1QBNR b kq - 2 5",
+    "B0Move": "e5c6",
+    "B1Move": "e5c6",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "tactical-13",
+    "fen": "rnbqkbnr/p1p1pp1p/1p6/1P1p2p1/P4PP1/8/2PPP2P/RNBQKBNR w KQkq - 0 6",
+    "B0Move": "c1b2",
+    "B1Move": "f4g5",
+    "changed": true,
+    "order4Classification": "WORSENING_ALIGNMENT"
+  },
+  {
+    "positionId": "tactical-14",
+    "fen": "rnbk1b1r/pppp1ppp/2n1pq2/8/3PP3/2N2P1P/PPPK2P1/R1BQ1BNR b - - 2 6",
+    "B0Move": "c6d4",
+    "B1Move": "c6d4",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "tactical-15",
+    "fen": "r1bqkbnr/2pp1ppp/ppn1p3/2P5/8/N4P2/PP1PP1PP/R1BQKBNR w KQkq - 0 7",
+    "B0Move": "c5b6",
+    "B1Move": "c5b6",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "tactical-16",
+    "fen": "rnbqkbnr/2pp2pp/1p3p2/p3p3/5PP1/8/PPPPP2P/RNBQKBNR w KQkq - 0 5",
+    "B0Move": "f1g2",
+    "B1Move": "e2e4",
+    "changed": true,
+    "order4Classification": "MAINTAINING_BOTH_MISALIGNED"
+  },
+  {
+    "positionId": "tactical-17",
+    "fen": "r1bqkbnr/1ppppppp/n7/8/2PP2P1/p7/PP1QPP1P/RNB1KBNR b KQkq - 0 5",
+    "B0Move": "d7d5",
+    "B1Move": "a3b2",
+    "changed": true,
+    "order4Classification": "IMPROVING_ALIGNMENT"
+  },
+  {
+    "positionId": "tactical-18",
+    "fen": "rnbqk2r/pppp1p2/4pnpp/6N1/2N2P2/b7/PPPPP1PP/R1BQKB1R w KQkq - 2 6",
+    "B0Move": "g5f7",
+    "B1Move": "g5f7",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_ALIGNED"
+  },
+  {
+    "positionId": "tactical-19",
+    "fen": "rnbqkb2/p2ppppr/7n/1pp4p/4P2P/7Q/PPPPBPP1/RNB1K1NR b KQq - 3 6",
+    "B0Move": "b8c6",
+    "B1Move": "b8c6",
+    "changed": false,
+    "order4Classification": "MAINTAINING_BOTH_MISALIGNED"
+  },
+  {
+    "positionId": "tactical-20",
+    "fen": "rnb1kbnr/pp1pp1p1/8/q1p2p2/P5Pp/2P2P1B/1P1PP2P/RNBQK1NR w KQkq - 0 7",
+    "B0Move": "d1c2",
+    "B1Move": "g4f5",
+    "changed": true,
+    "order4Classification": "IMPROVING_ALIGNMENT"
+  }
+]
