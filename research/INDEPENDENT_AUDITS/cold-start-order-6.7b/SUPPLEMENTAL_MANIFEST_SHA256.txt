@@ -1,0 +1,20 @@
+# SUPPLEMENTAL SHA-256 MANIFEST — Order 6.7C consolidated audit records
+# Covers only the 16 copied independent-audit files under research/INDEPENDENT_AUDITS/cold-start-order-6.7b/.
+# Historical manifests (RESEARCH_FREEZE_COMPLETE_SHA256.txt, RESEARCH_FREEZE_ORDER_6_SHA256.txt, forensic manifests) are NOT modified by this file.
+
+d70a943259f3aa088893a18832f4466dd81a451765c624a47be7e1f229060411  research/INDEPENDENT_AUDITS/cold-start-order-6.7b/cold-start-reconstruction/COLD_START_RESEARCH_RECONSTRUCTION.md
+e89417754701f93903510fb83c8d523924475b2e7f804559560e6a0e1aab0dd2  research/INDEPENDENT_AUDITS/cold-start-order-6.7b/cold-start-reconstruction/ORDER_CHRONOLOGY.tsv
+e870718f71a246ed6f8e347539a77966ea4e83b31ed5b6f46371d7cb9c2834ca  research/INDEPENDENT_AUDITS/cold-start-order-6.7b/cold-start-reconstruction/SOURCE_AND_EVIDENCE_CLOSURE.tsv
+9b1b793b7c786b17a8c726480f0393e28f5ae4f90dadc71961fb141c7d028077  research/INDEPENDENT_AUDITS/cold-start-order-6.7b/cold-start-reconstruction/CLAIM_TO_PROOF_MAP.md
+b043247afea39574fc8f4110aec67de5ca46a3e373797e9d8d968d7698f2cda9  research/INDEPENDENT_AUDITS/cold-start-order-6.7b/cold-start-reconstruction/RECONSTRUCTION_FILE_MANIFEST.tsv
+fd5643ff1c0b4c41a50f17de5064c4e67b206cfae8cfae9eff34dca4afc1e0d2  research/INDEPENDENT_AUDITS/cold-start-order-6.7b/cold-start-reconstruction/RECONSTRUCTION_HASH_VERIFICATION.tsv
+963397d68411c5d60ef9fa44dba89345fffc5f7e7e929253cd9567da6cd7b3bc  research/INDEPENDENT_AUDITS/cold-start-order-6.7b/cold-start-reconstruction/ORDER_BY_ORDER_RECONSTRUCTION_LOG.md
+db882dae968efbedccc770bfb7c71a1c4fcc1240314f9938f3583b9321cfa1ba  research/INDEPENDENT_AUDITS/cold-start-order-6.7b/cold-start-reconstruction/BUILD_AND_TEST_REPRODUCTION_REPORT.md
+0c84b696f39df9c9bf879cfad350846fe2e87ed9ddb136ad01f645915129aa51  research/INDEPENDENT_AUDITS/cold-start-order-6.7b/cold-start-reconstruction/UNRESOLVED_ARCHIVAL_GAPS.md
+0b0e32b50f713cd59565d81989d3c8ac5dafec237a51c8583129f876c7f25079  research/INDEPENDENT_AUDITS/cold-start-order-6.7b/cold-start-reconstruction/NEXT_RESEARCH_ACTION.md
+04a476486b74ceefa46827bedef29a46fa3701febb66ccbe96fb9706d1c34284  research/INDEPENDENT_AUDITS/cold-start-order-6.7b/order-6.7b-verification/COLD_START_DISCREPANCY_REGISTER.md
+e8ee8eefd827d1db5f9fe84b0c0239d873fd06ed861cb2b85008a11fca885e51  research/INDEPENDENT_AUDITS/cold-start-order-6.7b/order-6.7b-verification/ARCHIVE_FILE_CLOSURE_REPORT.md
+101761120320466a7fd67d3664737656d22c4c546711cd31578fed9556b4b39a  research/INDEPENDENT_AUDITS/cold-start-order-6.7b/order-6.7b-verification/MANIFEST_ERRATA.md
+0248e6720e79253ff5744fc653c879ab7078b98db1ffcd60c78a841fa3a9c228  research/INDEPENDENT_AUDITS/cold-start-order-6.7b/order-6.7b-verification/ORDER_COUNT_RECONCILIATION.md
+344f12af2eec0c1c16776a504779a19bb717e484e75b40ebac0083d5529483a1  research/INDEPENDENT_AUDITS/cold-start-order-6.7b/order-6.7b-verification/ORDER_6_7B_COMPLETION_REPORT.md
+110e0bfa95f6b9d065972828742add9bba32269871c741a9620979cf0c932290  research/INDEPENDENT_AUDITS/cold-start-order-6.7b/order-6.7b-verification/ORDER_2_3_INTERPRETATION_ERRATA.md
